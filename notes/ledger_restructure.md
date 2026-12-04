@@ -1,21 +1,29 @@
 # Ledger restructure: observable / object / status
 
-The earlier consistency reading mixed distinct objects and over-stated the status of several entries. The corrected ledger separates three columns for every line.
+## Convexity scope
+
+The full 1PI effective action is a Legendre transform and is therefore convex in the infinite-volume limit. At finite volume, or in the presence of a background field, the statement requires care. In a gauge theory the effective action is gauge-fixed; convexity is a property of \(\Gamma[\bar A]\) at fixed gauge, not of a gauge-invariant potential. All FRG curvature statements below are understood to be at fixed gauge and inside a truncation.
 
 ## Corrected entries
 
 | Observable | Object that carries the claim | Status |
 |---|---|---|
-| Glueball masses, string tension, \(\langle F^2\rangle\), continuum \(\chi_t\) | Lattice-regularised pure-gauge measure after continuum extrapolation | Lattice-controlled. Positive string tension is evidence of confinement, not a theorem of a mass gap. |
-| Running curvature \(a(k)\) | Background-field effective average action \(\Gamma_k[\bar A]\) inside a chosen truncation (vertex or local-potential) | Truncation- and gauge-dependent. Meaningful only for \(k>0\) (where \(\Gamma_k\) need not be convex) or for a background-field action that is not a Legendre transform. Cannot be identified with the curvature of the full convex effective action \(\Gamma_{k\to0}\). Best read as a Savvidy-type instability of the perturbative vacuum, not as direct evidence of a gapped branch. |
-| Instanton density / semi-classical \(\chi_t\) | Classical measure on the ADHM or fractional-instanton moduli space | Semi-classical. The integral over instanton size \(\rho\) is not under control: one-loop running produces an infrared divergence \(\rho^{b-5}\,d\rho\) with \(b=11N/3\). The phrase “stable classical measure” is too strong. |
-| Fractional charge on twisted tori or small \(S^1\) | Self-dual solutions of deformed Yang–Mills on \(\mathbb{R}^3\times S^1\) (centre-symmetric) | Semi-classical and controlled on the small circle (gap and confinement computed). The small-circle regime has not been proved to connect smoothly to \(\mathbb{R}^4\). |
-| Moduli-space metric of integer-charge instantons | ADHM hyperKähler quotient (instanton centre as coordinate) | Classical. Translation invariance forces the curvature with respect to the centre to vanish. This coordinate is not the ledger’s collective coordinate \(x\) (Wilson-loop moment or field-strength modulus). The constraint on the ledger’s \(x\) is only indirect. |
+| Glueball masses, string tension | Lattice-regularised pure-gauge measure after continuum extrapolation | Lattice-controlled. Positive string tension is evidence of confinement, not a theorem of a mass gap. No collective coordinate \(x\) and no curvature \(a\). |
+| Continuum \(\chi_t\) | Same lattice measure (gradient-flow or spectral-projector definition) | Lattice-controlled. Non-zero \(\chi_t\) is tied to the \(\eta'\) mass via Witten–Veneziano and to the structure of topological sectors. It is consistent with confinement but is not a statement about the glueball spectrum. Separate from the mass and string-tension line. |
+| Running curvature \(a(k)\) | Background-field effective average action \(\Gamma_k[\bar A]\) inside a chosen truncation and at fixed gauge | Truncation- and gauge-dependent. Meaningful only for \(k>0\) or for a background-field action that is not a Legendre transform. Best read as a Savvidy-type instability of the perturbative vacuum. |
+| Instanton density / semi-classical \(\chi_t\) | Classical measure on the ADHM or fractional-instanton moduli space | Semi-classical. Integral over size \(\rho\) uncontrolled (infrared divergence under one-loop running). |
+| Fractional charge on small \(S^1\) | Self-dual solutions of deformed Yang–Mills on \(\mathbb{R}^3\times S^1\) | Semi-classical and controlled on the small circle. Smooth connection to \(\mathbb{R}^4\) not proved. |
+| Moduli-space metric (instanton centre) | ADHM hyperKähler quotient | Classical. Curvature with respect to the centre vanishes by translation invariance. Not the ledger’s \(x\). |
 
-## What remains open
+## What the ledger records
 
-The only fully controlled entries are the lattice ones. None of them is a projection of the continuum measure onto the collective coordinate \(x\). The sign of \(a\) is comparable across entries only after the object that carries it has been stated. The full effective action \(\Gamma_{k\to0}\) is convex; a negative curvature at the origin cannot belong to it.
+The entries are compatible with, and do not contradict, an infrared measure that is gapped and topologically active. They are not three measurements of one common quantity. In particular:
+- lattice: positive gap-like scales (masses, \(\sigma\), \(\chi_t\)), with no \(x\) or \(a\);
+- FRG: instability of the perturbative vacuum inside one truncation and at fixed gauge;
+- semi-classical: a measure whose infrared behaviour is uncontrolled.
+
+The opening claim is therefore weakened from “records the same qualitative fact” to “is compatible with / does not contradict”.
 
 ## Ledger rule (revised)
 
-State the observable, the precise object (which functional, which scale, which gauge or truncation), and the status (lattice-controlled / truncation-dependent / semi-classical). Do not equate a background-field curvature at finite \(k\) with the curvature of the Legendre-transformed effective action, and do not treat the instanton-size integral as controlled.
+State the observable, the precise object (functional, scale, gauge, truncation), and the status. Name the gauge-fixing when convexity or curvature is discussed. Keep \(\chi_t\) on its own line. Do not equate a background-field curvature at finite \(k\) with the curvature of the Legendre-transformed effective action.
