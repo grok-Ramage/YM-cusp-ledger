@@ -24,7 +24,7 @@ Dropping the linear term reduces the cusp to the pitchfork
 \[
  V=\tfrac14 x^4+\tfrac12 a x^2.
 \]
-A pitchfork requires a \(\mathbb{Z}_2\) symmetry \(x\to -x\). No such symmetry has been identified for the collective coordinate used in the ledger. Without it, a generic one-variable potential near a degenerate critical point contains a cubic term and is a fold (or a cusp once a second control parameter is restored).
+A pitchfork requires a \(\mathbb{Z}_2\) symmetry \(x\to -x\). No such symmetry has been identified for the collective coordinate used in the ledger. Without it, a generic one-variable potential near a degenerate critical point contains a cubic term and is a fold. A cusp appears only when that cubic coefficient is also tuned to zero by a second independent control parameter. No such pair of knobs is identified at zero temperature.
 
 Pure Yang–Mills at zero temperature and infinite volume has no tunable control parameter; \(\Lambda\) only sets the overall scale. Driving a curvature negative requires an external knob. The ledger must name one: temperature, volume, quark mass, or the renormalisation-group scale \(k\).
 
@@ -44,13 +44,10 @@ and the large-deviation rate function
 \[
  V_{\rm eff}(x)=-\lim_{V\to\infty}\frac1V\log p(\bar P=x).
 \]
-In infinite volume this rate function is convex, so its second derivative at any interior minimum is non-negative. A genuine signal of instability appears only as a flat region or a first-order structure at finite volume, and only when a control parameter (temperature, volume, …) is varied.
+In infinite volume this rate function is convex, so its second derivative at any interior minimum is non-negative. A flat region is the signature of a first-order transition (Maxwell construction): the finite-volume rate function is non-convex and its infinite-volume limit is the convex hull. This is the standard lattice description of the deconfinement transition. A genuine signal appears only when a control parameter is varied.
 
-The centred reference point must be a symmetric configuration of a physical symmetry, not the sample mean. A concrete realisation is the Polyakov loop at finite temperature: the \(\mathbb{Z}_N\) centre symmetry defines the symmetric point, the control parameter is \(T\), and the symmetric point is unstable above \(T_c\) and stable below it. That sign change is already established. Whether an analogous structure exists at zero temperature remains open; the ledger does not yet supply it.
+The centred reference point must be a symmetric configuration of a physical symmetry, not the sample mean. A concrete realisation is the Polyakov loop at finite temperature: the \(\mathbb{Z}_N\) centre symmetry defines the symmetric point, the control parameter is \(T\), and the symmetric point is unstable above \(T_c\) and stable below it. That sign change is already established. At zero temperature the centre symmetry is unbroken in the confined vacuum, so the natural symmetric point is already the vacuum. An unstable symmetric point would require a different symmetry or a different control parameter. Whether an analogous structure exists at zero temperature remains open.
 
 ## Ledger implication
 
-- Instanton line: infrared growth of the one-loop measure, terminating where the approximation breaks down.
-- Normal form: pitchfork only if a \(\mathbb{Z}_2\) is present; otherwise a fold. A physical control parameter must be named.
-- Dilaton: non-polynomial; local expansion is stable.
-- \(x\): volume-averaged rate function (convex in infinite volume). Polyakov-loop example supplies a known sign change with temperature.
+See the frozen status table.
