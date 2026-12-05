@@ -1,0 +1,6 @@
+# raw Monte Carlo output (large binary; SHA-384 sums are in results/SHA384SUMS_raw_npz)
+results/raw/
+*.npz
+*.npz.part
+__pycache__/
+*.pyc
