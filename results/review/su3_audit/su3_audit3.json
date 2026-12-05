@@ -1,0 +1,330 @@
+{
+ "power": {
+  "6_0.0": {
+   "r0": 0.1468391941421625,
+   "tau_target": 6.085584809415538,
+   "tau": 5.085493546025008,
+   "s_over_r0": 0.5,
+   "landau95": 0.0,
+   "landau50": 0.075,
+   "direct95": 0.125
+  },
+  "6_0.1": {
+   "r0": 0.1468391941421625,
+   "tau_target": 6.085584809415538,
+   "tau": 5.406656855364022,
+   "s_over_r0": 0.4100935418596196,
+   "landau95": 0.0,
+   "landau50": 0.05,
+   "direct95": 0.175
+  },
+  "6_0.2": {
+   "r0": 0.1468391941421625,
+   "tau_target": 6.085584809415538,
+   "tau": 6.13000306467588,
+   "s_over_r0": 0.3808458665397354,
+   "landau95": 0.0,
+   "landau50": 0.0,
+   "direct95": 0.375
+  },
+  "6_0.3": {
+   "r0": 0.1468391941421625,
+   "tau_target": 6.085584809415538,
+   "tau": 6.618881805531413,
+   "s_over_r0": 0.3584356388455739,
+   "landau95": 0.0,
+   "landau50": 0.075,
+   "direct95": 0.5
+  },
+  "6_0.5": {
+   "r0": 0.1468391941421625,
+   "tau_target": 6.085584809415538,
+   "tau": 6.873390112012421,
+   "s_over_r0": 0.3248635080343221,
+   "landau95": 0.0,
+   "landau50": 0.0,
+   "direct95": 0.75
+  },
+  "8_0.0": {
+   "r0": 0.1533768352629217,
+   "tau_target": 11.648138067507864,
+   "tau": 8.746721859097644,
+   "s_over_r0": 0.5,
+   "landau95": 0.0,
+   "landau50": 0.075,
+   "direct95": 0.075
+  },
+  "8_0.1": {
+   "r0": 0.1533768352629217,
+   "tau_target": 11.648138067507864,
+   "tau": 9.411509538927678,
+   "s_over_r0": 0.41009354185961966,
+   "landau95": 0.0,
+   "landau50": 0.15,
+   "direct95": 0.25
+  },
+  "8_0.2": {
+   "r0": 0.1533768352629217,
+   "tau_target": 11.648138067507864,
+   "tau": 10.19612928029293,
+   "s_over_r0": 0.3808458665397354,
+   "landau95": 0.0,
+   "landau50": 0.05,
+   "direct95": 0.275
+  },
+  "8_0.3": {
+   "r0": 0.1533768352629217,
+   "tau_target": 11.648138067507864,
+   "tau": 11.182362366995727,
+   "s_over_r0": 0.35843563884557383,
+   "landau95": 0.0,
+   "landau50": 0.05,
+   "direct95": 0.425
+  },
+  "8_0.5": {
+   "r0": 0.1533768352629217,
+   "tau_target": 11.648138067507864,
+   "tau": 11.114529163971309,
+   "s_over_r0": 0.32486350803432207,
+   "landau95": 0.0,
+   "landau50": 0.0,
+   "direct95": 0.675
+  },
+  "10_0.0": {
+   "r0": 0.15757572075776258,
+   "tau_target": 15.12048715284383,
+   "tau": 10.623094450146514,
+   "s_over_r0": 0.5,
+   "landau95": 0.0,
+   "landau50": 0.125,
+   "direct95": 0.1
+  },
+  "10_0.1": {
+   "r0": 0.15757572075776258,
+   "tau_target": 15.12048715284383,
+   "tau": 13.785129185588346,
+   "s_over_r0": 0.41009354185961966,
+   "landau95": 0.0,
+   "landau50": 0.175,
+   "direct95": 0.2
+  },
+  "10_0.2": {
+   "r0": 0.15757572075776258,
+   "tau_target": 15.12048715284383,
+   "tau": 13.963350477624449,
+   "s_over_r0": 0.3808458665397354,
+   "landau95": 0.025,
+   "landau50": 0.125,
+   "direct95": 0.35
+  },
+  "10_0.3": {
+   "r0": 0.15757572075776258,
+   "tau_target": 15.12048715284383,
+   "tau": 15.215227395068814,
+   "s_over_r0": 0.3584356388455739,
+   "landau95": 0.0,
+   "landau50": 0.025,
+   "direct95": 0.375
+  },
+  "10_0.5": {
+   "r0": 0.15757572075776258,
+   "tau_target": 15.12048715284383,
+   "tau": 16.328996322486812,
+   "s_over_r0": 0.32486350803432207,
+   "landau95": 0.0,
+   "landau50": 0.05,
+   "direct95": 0.6
+  }
+ },
+ "hysteresis": {
+  "6_5.5": {
+   "near": 0.832,
+   "raw_origin": 85,
+   "raw_ring": 7,
+   "dwell_origin": 85,
+   "dwell_ring": 7
+  },
+  "8_5.5": {
+   "near": 0.99,
+   "raw_origin": 4,
+   "raw_ring": 1,
+   "dwell_origin": 4,
+   "dwell_ring": 1
+  },
+  "10_5.5": {
+   "near": 1.0,
+   "raw_origin": 0,
+   "raw_ring": 0,
+   "dwell_origin": 0,
+   "dwell_ring": 0
+  },
+  "6_5.6": {
+   "near": 0.606,
+   "raw_origin": 80,
+   "raw_ring": 15,
+   "dwell_origin": 70,
+   "dwell_ring": 6
+  },
+  "8_5.6": {
+   "near": 0.867,
+   "raw_origin": 42,
+   "raw_ring": 0,
+   "dwell_origin": 41,
+   "dwell_ring": 0
+  },
+  "10_5.6": {
+   "near": 0.99,
+   "raw_origin": 4,
+   "raw_ring": 0,
+   "dwell_origin": 4,
+   "dwell_ring": 0
+  },
+  "6_5.65": {
+   "near": 0.272,
+   "raw_origin": 50,
+   "raw_ring": 28,
+   "dwell_origin": 22,
+   "dwell_ring": 2
+  },
+  "8_5.65": {
+   "near": 0.509,
+   "raw_origin": 38,
+   "raw_ring": 2,
+   "dwell_origin": 25,
+   "dwell_ring": 2
+  },
+  "10_5.65": {
+   "near": 0.796,
+   "raw_origin": 25,
+   "raw_ring": 0,
+   "dwell_origin": 25,
+   "dwell_ring": 0
+  },
+  "6_5.68": {
+   "near": 0.135,
+   "raw_origin": 35,
+   "raw_ring": 17,
+   "dwell_origin": 13,
+   "dwell_ring": 5
+  },
+  "8_5.68": {
+   "near": 0.234,
+   "raw_origin": 27,
+   "raw_ring": 1,
+   "dwell_origin": 8,
+   "dwell_ring": 0
+  },
+  "10_5.68": {
+   "near": 0.465,
+   "raw_origin": 19,
+   "raw_ring": 1,
+   "dwell_origin": 11,
+   "dwell_ring": 0
+  },
+  "6_5.7": {
+   "near": 0.106,
+   "raw_origin": 21,
+   "raw_ring": 21,
+   "dwell_origin": 10,
+   "dwell_ring": 5
+  },
+  "8_5.7": {
+   "near": 0.062,
+   "raw_origin": 2,
+   "raw_ring": 2,
+   "dwell_origin": 2,
+   "dwell_ring": 1
+  },
+  "10_5.7": {
+   "near": 0.022,
+   "raw_origin": 0,
+   "raw_ring": 0,
+   "dwell_origin": 0,
+   "dwell_ring": 0
+  },
+  "6_5.72": {
+   "near": 0.06,
+   "raw_origin": 14,
+   "raw_ring": 13,
+   "dwell_origin": 6,
+   "dwell_ring": 2
+  },
+  "8_5.72": {
+   "near": 0.017,
+   "raw_origin": 2,
+   "raw_ring": 4,
+   "dwell_origin": 0,
+   "dwell_ring": 0
+  },
+  "10_5.72": {
+   "near": 0.001,
+   "raw_origin": 0,
+   "raw_ring": 0,
+   "dwell_origin": 0,
+   "dwell_ring": 0
+  },
+  "6_5.75": {
+   "near": 0.02,
+   "raw_origin": 6,
+   "raw_ring": 8,
+   "dwell_origin": 4,
+   "dwell_ring": 1
+  },
+  "8_5.75": {
+   "near": 0.0,
+   "raw_origin": 0,
+   "raw_ring": 0,
+   "dwell_origin": 0,
+   "dwell_ring": 0
+  },
+  "10_5.75": {
+   "near": 0.0,
+   "raw_origin": 0,
+   "raw_ring": 0,
+   "dwell_origin": 0,
+   "dwell_ring": 0
+  },
+  "6_5.8": {
+   "near": 0.041,
+   "raw_origin": 5,
+   "raw_ring": 16,
+   "dwell_origin": 5,
+   "dwell_ring": 6
+  },
+  "8_5.8": {
+   "near": 0.0,
+   "raw_origin": 0,
+   "raw_ring": 0,
+   "dwell_origin": 0,
+   "dwell_ring": 0
+  },
+  "10_5.8": {
+   "near": 0.0,
+   "raw_origin": 0,
+   "raw_ring": 0,
+   "dwell_origin": 0,
+   "dwell_ring": 0
+  },
+  "6_5.9": {
+   "near": 0.01,
+   "raw_origin": 1,
+   "raw_ring": 9,
+   "dwell_origin": 1,
+   "dwell_ring": 3
+  },
+  "8_5.9": {
+   "near": 0.0,
+   "raw_origin": 0,
+   "raw_ring": 0,
+   "dwell_origin": 0,
+   "dwell_ring": 0
+  },
+  "10_5.9": {
+   "near": 0.0,
+   "raw_origin": 0,
+   "raw_ring": 0,
+   "dwell_origin": 0,
+   "dwell_ring": 0
+  }
+ }
+}

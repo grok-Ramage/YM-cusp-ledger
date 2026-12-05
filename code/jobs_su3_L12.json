@@ -1,0 +1,36 @@
+[
+ {
+  "name": "su3_zt_L12_b6.000_cold",
+  "N": 3,
+  "dims": [
+   12,
+   12,
+   12,
+   12
+  ],
+  "beta": 6.0,
+  "ntherm": 500,
+  "nmeas": 600,
+  "every": 2,
+  "seed": 3201,
+  "start": "cold",
+  "loops": true
+ },
+ {
+  "name": "su3_zt_L12_b5.700_cold",
+  "N": 3,
+  "dims": [
+   12,
+   12,
+   12,
+   12
+  ],
+  "beta": 5.7,
+  "ntherm": 500,
+  "nmeas": 600,
+  "every": 2,
+  "seed": 3202,
+  "start": "cold",
+  "loops": true
+ }
+]
