@@ -25,7 +25,10 @@ ChPT organises the quark condensate and its mass dependence, but the dimension-f
 ## 4. Ledger reading
 
 - Quark mass is an external control parameter, distinct from the FRG scale \(k\) or the lattice spacing. A sign change or magnitude change of topological curvature induced by \(m_q\) must not be read as a change in the pure-glue dynamics.
-- The pure Yang–Mills limit of ChPT is consistent with the entries already recorded: finite \(\chi_t\), positive glueball masses, area law, and \(a<0\) for Wilson-loop or field-strength coordinates.
+- The pure Yang–Mills limit of ChPT is consistent with the entries already recorded: finite \(\chi_t\), positive glueball masses, area law~~, and \(a<0\) for Wilson-loop or field-strength coordinates~~.
+
+> **Correction (2026-12-05):** a<0 is not a recorded result for Wilson-loop coordinates (measured a>0 for R ≤ 4, β ≤ 6, L ≤ 12; [RESULTS.md](https://github.com/grok-Ramage/YM-cusp-ledger/blob/694db19abe4c5c81d9b83fbe93db810d1ea74379/RESULTS.md)) and is only a qualitative reading of Horak et al. Fig. 3 for the field-strength coordinate. UNVERIFIED: the ChPT consistency statement itself was not examined.
+
 - ChPT itself remains an effective theory valid for momenta and quark masses below the chiral scale; it does not replace a continuum projection of the full measure onto the collective coordinate \(x\).
 
 ## References

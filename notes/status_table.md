@@ -22,3 +22,10 @@ The infinite-volume rate function is convex, so \(a\ge 0\). A flat region is the
 ## Opening sentence
 
 The ledger records probes that are compatible with, and not derived from, a single infrared picture. The only fully controlled sign change is the spontaneous breaking of \(\mathbb{Z}_N\) centre symmetry above \(T_c\). Everything else remains subordinate to the existence of a continuum measure and to the open status of any zero-temperature analogue.
+
+## Correction (2026-12-05)
+The frozen table above is left unchanged. Evidence status of its rows, from our measurements and checks (details in `EVIDENCE_REGISTER.md`):
+- Z_N breaking row: the Polyakov-loop curvature changes sign at deconfinement in our data (SU(2) between β = 2.25 and 2.30; SU(3) between 5.68 and 5.72, with a non-ergodicity caveat). That "only" this sign change is controlled cannot be tested by us.
+- Order of the transition: second order for SU(2) and first order for SU(3) are literature statements. Our Nt = 4, Ns ≤ 10 SU(3) runs can neither confirm nor refute first order (expected dip 0.13/0.24/0.37 at Ns = 6/8/10 is below the pipeline's detection power; [RESULTS.md](https://github.com/grok-Ramage/YM-cusp-ledger/blob/694db19abe4c5c81d9b83fbe93db810d1ea74379/RESULTS.md) §7d).
+- FRG row: "Savvidy-type instability" is an interpretation not made by Horak et al.; UNVERIFIED. The row "no collective coordinate x or curvature a" for lattice spectra agrees with our data.
+- Normal-form remark and rate-function remark: standard statements, not tested by us (we have one control parameter, β).

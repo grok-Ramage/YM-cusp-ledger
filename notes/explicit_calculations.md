@@ -46,6 +46,9 @@ and the large-deviation rate function
 \]
 In infinite volume this rate function is convex, so its second derivative at any interior minimum is non-negative. A flat region is the signature of a first-order transition (Maxwell construction): the finite-volume rate function is non-convex and its infinite-volume limit is the convex hull. This is the standard lattice description of the deconfinement transition. A genuine signal appears only when a control parameter is varied.
 
+> **Measured (2026-12-05):** the centring statement above is borne out. Sample-centred a·σ² is positive in all 164 local-loop histograms (SU(2) 86, SU(3) 78), range 0.241–0.833; fixed-origin fits at x = 0 give no informative negative value ([RESULTS.md](https://github.com/grok-Ramage/YM-cusp-ledger/blob/694db19abe4c5c81d9b83fbe93db810d1ea74379/RESULTS.md) §1, §2, §2d, §7e). The Polyakov-loop curvature with origin P = 0 fixed by centre symmetry does change sign at deconfinement (§3, §7).
+
+
 The centred reference point must be a symmetric configuration of a physical symmetry, not the sample mean. A concrete realisation is the Polyakov loop at finite temperature: the \(\mathbb{Z}_N\) centre symmetry defines the symmetric point, the control parameter is \(T\), and the symmetric point is unstable above \(T_c\) and stable below it. That sign change is already established. At zero temperature the centre symmetry is unbroken in the confined vacuum, so the natural symmetric point is already the vacuum. An unstable symmetric point would require a different symmetry or a different control parameter. Whether an analogous structure exists at zero temperature remains open.
 
 ## Ledger implication

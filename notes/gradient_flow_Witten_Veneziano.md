@@ -34,7 +34,10 @@ After continuum and SU(2) chiral extrapolations the two sides agree within uncer
 
 - Gradient flow supplies a controlled, gauge-invariant definition of the topological collective coordinate. Its susceptibility is independent of the smoothing radius in the continuum and is consistent with the mass-gap scale already recorded (\(\chi_t^{1/4}\approx198\,\mathrm{MeV}\)).
 - The Witten–Veneziano relation provides an independent cross-check that the same pure-glue infrared measure accounts for a physical, gauge-invariant mass (the \(\eta'\)).
-- Both results remain diagnostic: they reinforce \(a<0\) for topological coordinates but stay subordinate to a truncation-free continuum projection onto the original Wilson-loop or field-strength coordinate \(x\).
+- Both results remain diagnostic: ~~they reinforce \(a<0\) for topological coordinates but~~ stay subordinate to a truncation-free continuum projection onto the original Wilson-loop or field-strength coordinate \(x\).
+
+> **Correction (2026-12-05):** No curvature a was defined or measured for a topological coordinate in this ledger; χ_t>0 is a positive curvature of the vacuum energy in θ (see topological_charge_quark_mass.md correction). Label: UNSOURCED. The sentence's remaining scope statement stands.
+
 
 ## References
 - Lüscher, gradient-flow papers (2010–2011) and subsequent lattice implementations.
