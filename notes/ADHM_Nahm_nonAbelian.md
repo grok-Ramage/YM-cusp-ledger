@@ -20,7 +20,10 @@ The Nahm transform supplies an analytic bridge between integer-charge ADHM data 
 
 - ADHM for classical non-Abelian groups and the Nahm transform furnish the complete classical geometry of integer-charge instantons and a duality relating them to calorons and twisted (fractional) configurations.
 - The geometry remains classical and hyperKähler. It is consistent with a finite topological susceptibility of the observed magnitude but does not replace continuum lattice determinations of \(\chi_t\) nor the controlled projection onto the collective coordinate \(x\).
-- No local curvature instability contradicting \(a<0\) appears in the known dual pairs.
+- ~~No local curvature instability contradicting \(a<0\) appears in the known dual pairs.~~
+
+> **Correction (2026-12-05):** Same remark as in moduli_space_fractional_instantons.md: a<0 is not established for the ledger's x, so this is not evidence for it. Label: UNSOURCED as support for a<0.
+
 
 ## References
 - Atiyah, Drinfeld, Hitchin, Manin, Phys. Lett. A 65 (1978) 185 (original ADHM).

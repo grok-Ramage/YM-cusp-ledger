@@ -30,6 +30,9 @@ The Witten–Veneziano formula relating the pure-gauge \(\chi_t\) to the \(\eta'
 - Higher-order ChPT organises the quark-mass dependence but does not alter the pure-glue limit in which the topological curvature remains non-zero.
 - Both the susceptibility and its slope are local-instability diagnostics for the topological sector; they remain subordinate to a controlled continuum projection onto the original collective coordinate \(x\).
 
+> **Correction (2026-12-05):** "local-instability diagnostics" is unsupported wording: χ_t>0 is a positive curvature of the vacuum energy in θ (ε(θ)=ε₀+χ_t(1−cos θ), instanton_liquid_topological_susceptibility.md), not an instability. Label: UNSOURCED. The values of χ_t quoted in this note were not re-measured by us (UNVERIFIED).
+
+
 ## References
 - Dürr & Fuwa, arXiv:2501.08217 (pure SU(3) continuum \(\chi_t\)).
 - Bonanno, JHEP 01 (2024) 116 (\(\chi'\)).

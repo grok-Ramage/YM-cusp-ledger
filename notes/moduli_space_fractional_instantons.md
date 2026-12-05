@@ -26,7 +26,10 @@ Dimensional reduction on a thin torus maps these four-dimensional solutions onto
 
 - The moduli-space geometry supplies the classical phase space on which a semi-classical liquid of fractional instantons is defined. Its dimension and Kähler structure are consistent with a finite topological susceptibility of the observed magnitude.
 - The geometry remains classical. It does not replace the continuum lattice determination of \(\chi_t\) nor the controlled projection of the four-dimensional measure onto the collective coordinate \(x\).
-- No sign of a local curvature instability that would contradict \(a<0\) has appeared in the known moduli spaces.
+- ~~No sign of a local curvature instability that would contradict \(a<0\) has appeared in the known moduli spaces.~~
+
+> **Correction (2026-12-05):** a<0 is not established for the ledger's x (measured a>0 for Wilson loops at R ≤ 4, β ≤ 6, L ≤ 12; qualitative FRG reading only). This sentence records only the absence of a contradiction within moduli-space geometry, which the ledger already says is not x. Label: UNSOURCED as support for a<0.
+
 
 ## References
 - Hayashi et al., JHEP 03 (2026) 185 (arXiv:2507.12802) — moduli space of fractional BPS lumps.

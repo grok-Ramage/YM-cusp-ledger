@@ -26,7 +26,10 @@ Fractional-instanton liquids have been proposed as a unified microscopic picture
 
 - Instanton-liquid calculations supply a semi-classical cross-check that a non-zero pure-glue topological susceptibility of the observed magnitude is natural once the infrared measure is concentrated on topologically non-trivial configurations.
 - They are consistent with the continuum lattice value and with the mass-gap scale, but they are effective models. The controlled continuum projection onto the Wilson-loop or field-strength coordinate \(x\) remains the primary diagnostic.
-- The failure of the dilute-gas approximation at low temperature reinforces that the infrared dynamics are strongly interacting — the same regime in which the local curvature \(a<0\) is recorded.
+- The failure of the dilute-gas approximation at low temperature reinforces that the infrared dynamics are strongly interacting — ~~the same regime in which the local curvature \(a<0\) is recorded~~.
+
+> **Correction (2026-12-05):** no local curvature a<0 is recorded for Wilson loops (measured a>0 for R ≤ 4, β ≤ 6, L ≤ 12; [RESULTS.md](https://github.com/grok-Ramage/YM-cusp-ledger/blob/694db19abe4c5c81d9b83fbe93db810d1ea74379/RESULTS.md)); only a qualitative reading of one FRG figure. The remaining claim (strongly interacting infrared dynamics) is UNVERIFIED here.
+
 
 ## References
 - Wantz, Nucl. Phys. B 829 (2010) 48 (IILM grand-canonical calibrations).
