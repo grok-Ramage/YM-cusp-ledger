@@ -1,4 +1,4 @@
-Local histograms: 156. Histogram-origin fits: 710 (origins: x=0 with 0.5σ and 1σ windows, (β/4)^(R²), u_single^(R²), sample mean).
+Local histograms: 164. Histogram-origin fits: 742 (origins: x=0 with 0.5σ and 1σ windows, (β/4)^(R²), u_single^(R²), sample mean).
 Fits whose window is clipped by the support (rule active): 16.
 
 | N | L | β | start | R | origin | x0 | with rule | without rule | sign change | significance change |
@@ -116,3 +116,7 @@ Uninformative fixed-origin fits (criterion set after Thomas's review, 2026-12-04
 | 3 | 8 | 20.0 | cold | 4 | zero_w1 | 0.0000 | -2.31 | 1600973 | 1600973 | 0.967±0.008 |
 | 2 | 10 | 2.5 | cold | 1 | zero | 0.0000 | -2.43 | 2291333 | 1388329 | 0.150±0.018 |
 | 2 | 10 | 2.5 | cold | 1 | zero_w1 | 0.0000 | -2.43 | 5231350 | 3169700 | 0.123±0.003 |
+| 3 | 12 | 5.7 | cold | 1 | zero | 0.0000 | -2.63 | 2073299 | 528436 | 0.427±0.020 |
+| 3 | 12 | 5.7 | cold | 1 | zero_w1 | 0.0000 | -2.63 | 5136056 | 1309063 | 0.417±0.004 |
+| 3 | 12 | 6.0 | cold | 1 | zero | 0.0000 | -3.14 | 940731 | 544610 | 0.457±0.031 |
+| 3 | 12 | 6.0 | cold | 1 | zero_w1 | 0.0000 | -3.14 | 2422341 | 1402348 | 0.440±0.006 |
