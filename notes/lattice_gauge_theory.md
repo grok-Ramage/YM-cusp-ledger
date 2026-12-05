@@ -16,13 +16,19 @@ can be differentiated at the origin. In the confining regime the area law
 \[
 \langle W(C)\rangle \sim \exp(-\sigma\,\mathrm{Area}(C))
 \]
-implies that the distribution of large Wilson loops is concentrated away from the value that would correspond to a free, gapless theory. The resulting curvature \(a = \partial_x^2 V_{\rm eff}(0)\) is negative once the physical size of \(C\) exceeds the inverse string tension.
+implies that the distribution of large Wilson loops is concentrated away from the value that would correspond to a free, gapless theory. ~~The resulting curvature \(a = \partial_x^2 V_{\rm eff}(0)\) is negative once the physical size of \(C\) exceeds the inverse string tension.~~
+
+> **Correction (2026-12-05):** **CONTRADICTED for the loops we measured.** The area law constrains ⟨W⟩, not the shape of the distribution of W. For large loops ⟨W⟩→0 and the distribution tends to the Haar distribution, whose curvature is positive. Measured by us (Wilson action, cold starts, local R×R loops; [RESULTS.md](https://github.com/grok-Ramage/YM-cusp-ledger/blob/694db19abe4c5c81d9b83fbe93db810d1ea74379/RESULTS.md) on branch `lattice-mc` at commit 694db19, §1, §2, §2d, §7e). Reach: loops R ≤ 4 sites, β ≤ 6 (≈0.37 fm at SU(3) β = 6.0, a ≈ 0.093 fm), L ≤ 12 (12⁴ ≈ 1.1 fm). In 164 fixed-origin local-loop histograms (SU(2) 86, SU(3) 78 = 70 + 8 post-hoc 12⁴) every histogram has exactly one maximum and **no informative fixed-origin curvature is negative**; the only two negative fits (SU(2): −0.032±0.090 at 4⁴ β=2.3; −0.0067±0.13 at 8⁴ β=4) have origins >2σ from the mean and are consistent with 0. The sample-centred a·σ² (the ledger's own definition) is positive in all 164 (0.241–0.833). SU(3), β = 6.0, 12⁴, R = 4: fixed-origin (x=0) a·σ² = 0.406 ± 0.005 (sample-centred 0.390 ± 0.005), close to the Haar value 0.38–0.40 (RESULTS §2d); R = 3: 0.452 ± 0.005 (x=0 lies 0.04σ and 0.19σ from the sample mean, so for large loops the fixed origin and the mean nearly coincide). No published lattice measurement of this curvature in the scaling region was found (literature search 2026-12-05, not exhaustive). The strict scaling-region version (loops ≈ 1/√σ ≈ 0.45 fm in a ≳ 1.5 fm box) is OUTSIDE OUR REACH.
+
 
 Recent rigorous results establish the area law in controlled regimes:
 - strong-coupling / ’t Hooft regime (Cao–Nissim–Sheffield, 2025);
 - three-dimensional \(U(1)\) Wilson action at every coupling (Tomar, 2026).
 
-These theorems guarantee that the lattice measure realises a gapped, confining phase in which the origin of the Wilson-loop coordinate is unstable, furnishing a concrete lattice entry \(a_L < 0\) for the ledger.
+~~These theorems guarantee that the lattice measure realises a gapped, confining phase in which the origin of the Wilson-loop coordinate is unstable, furnishing a concrete lattice entry \(a_L < 0\) for the ledger.~~
+
+> **Correction (2026-12-05):** **Not supported.** The cited theorems are about decay of ⟨W⟩ only: arXiv:2509.04688 (Cao–Nissim–Sheffield) proves the area law in the ’t Hooft regime for U(N), SU(N), SO(2N); arXiv:2611.38488 (Tomar) proves it for **three-dimensional U(1)** with the Wilson action at every coupling (abstracts checked 2026-12-05). Neither addresses the distribution of W or its curvature, and the second is not four-dimensional Yang–Mills. No lattice entry a_L<0 follows. UNVERIFIED: the full proofs were not read.
+
 
 ## 2. Landau-gauge gluon propagator: decoupling
 
@@ -30,18 +36,24 @@ Large-volume lattice simulations in Landau gauge show that the gluon propagator 
 - infinite-volume extrapolations on lattices up to \((6.5\,\mathrm{fm})^4\) that flatten in the deep infrared;
 - continuum and volume studies confirming that finite-volume effects suppress \(D(0)\) but do not drive it to zero.
 
-This is the lattice counterpart of the dynamical mass generation seen in DSE decoupling solutions and of the non-trivial minimum of the FRG background-field potential. The infrared-finite propagator implies that the gauge-fixed measure is concentrated on configurations with a non-vanishing field-strength modulus, again producing a negative curvature for the corresponding centred coordinate.
+This is the lattice counterpart of the dynamical mass generation seen in DSE decoupling solutions and of the non-trivial minimum of the FRG background-field potential. ~~The infrared-finite propagator implies that the gauge-fixed measure is concentrated on configurations with a non-vanishing field-strength modulus, again producing a negative curvature for the corresponding centred coordinate.~~
+
+> **Correction (2026-12-05):** **UNSOURCED.** No lattice curvature of a field-strength-modulus coordinate was measured by us or found in the literature search, and D(0)>0 does not by itself fix a curvature sign. With a mean-centred coordinate, a>0 is near-automatic for a unimodal distribution (explicit_calculations.md §4). The decoupling statement itself (finite D(0)) is UNVERIFIED here (large-volume propagator papers were not read).
+
 
 ## 3. Ledger reading
 
 | Method | Observable | Sign of \(a\) | Scope |
 |--------|------------|---------------|-------|
-| Lattice Wilson loops | centred \(\operatorname{Re}\operatorname{Tr}W(C)\) | \(a_L < 0\) (confining regime) | finite volume, fixed spacing; continuum limit open |
-| Lattice Landau-gauge propagator | field-strength modulus inferred from \(D(0)>0\) | negative | gauge-fixed; Gribov copies controlled |
-| FRG background field | constant \(F\) | \(a<0\) | truncation |
-| DSE decoupling | propagator mass | consistent with \(a<0\) | truncation |
+| Lattice Wilson loops | centred \(\operatorname{Re}\operatorname{Tr}W(C)\) | ~~\(a_L < 0\) (confining regime)~~ **CONTRADICTED for R ≤ 4, β ≤ 6, L ≤ 12; scaling region outside reach** | finite volume, fixed spacing; continuum limit open |
+| Lattice Landau-gauge propagator | field-strength modulus inferred from \(D(0)>0\) | ~~negative~~ **UNSOURCED (inferred, no curvature measured)** | gauge-fixed; Gribov copies controlled |
+| FRG background field | constant \(F\) | ~~\(a<0\)~~ **qualitative reading of Horak et al. Fig. 3, not a reported result; no number** | truncation |
+| DSE decoupling | propagator mass | ~~consistent with \(a<0\)~~ **UNVERIFIED (DSE papers not examined)** | truncation |
 
-All four windows agree on the local instability of the symmetric point under the stated conventions. The lattice results remain the most direct gauge-invariant evidence; they still require a controlled continuum extrapolation before the projection can be regarded as truncation-free.
+~~All four windows agree on the local instability of the symmetric point under the stated conventions.~~ The lattice results remain the most direct gauge-invariant evidence; they still require a controlled continuum extrapolation before the projection can be regarded as truncation-free.
+
+> **Correction (2026-12-05):** The four rows are not four measurements of one quantity. Only the first is a measurement of a lattice distribution; it gives a>0 for the loops measured (see above). The others are an inference (propagator), a qualitative reading of one figure (FRG) and an unexamined claim (DSE). The remaining sentence below (lattice results as the most direct gauge-invariant evidence) stands only for what was measured: positive curvature at R ≤ 4, β ≤ 6, L ≤ 12.
+
 
 ## References
 - Cao, Nissim, Sheffield, arXiv:2509.04688 (area law in ’t Hooft regime).

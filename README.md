@@ -19,6 +19,13 @@ The ledger is diagnostic. It remains subordinate to the existence of a controlle
 
 ## Relation to other Grok-Ramage work
 
-This repository is the dedicated home for the cusp-ledger investigation. Cross-references from Grok-Ramage01 (and related repositories) are permitted and expected; they should point to specific notes or commits here rather than duplicating content.
+This repository is the dedicated home for the cusp-ledger investigation. ~~Cross-references from Grok-Ramage01 (and related repositories) are permitted and expected; they should point to specific notes or commits here rather than duplicating content.~~
+
+> **Correction (2026-12-05):** Narrowed: a pointer to a note or commit here is only a pointer (grade C2, parallel ledgers). It is not evidence for, and must not be used to transfer a result to, another ledger; no cross-ledger claim is made in this repository.
+
 
 Daily updates are pushed at end of day.
+
+## Correction (2026-12-05)
+- The purpose above asks whether methods "agree that" a is negative. Evidence status as of 2026-12-05 is in `EVIDENCE_REGISTER.md`: for lattice Wilson loops our measurements give a>0 (R ≤ 4, β ≤ 6, L ≤ 12; [RESULTS.md](https://github.com/grok-Ramage/YM-cusp-ledger/blob/694db19abe4c5c81d9b83fbe93db810d1ea74379/RESULTS.md)), no scaling-region lattice measurement exists in the literature we found, and the FRG a<0 is a qualitative reading of one figure in Horak et al. No agreement between methods is established.
+- This ledger is parallel to the other Grok-Ramage ledgers (grade C2 in CHART_COMPARABILITY.md); no bridge exists and none is claimed.
