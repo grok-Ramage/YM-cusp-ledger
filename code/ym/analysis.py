@@ -355,7 +355,9 @@ def validation(zt, ft):
                           passed=bool(abs(z["plaq"] - pred) < tol), source=REFS[key]["source"]))
     # published plaquettes
     for N, b, key, L in ((2, 2.25, "su2_plaq_8^4_b2.25", 8), (2, 2.5, "su2_plaq_b2.5", 8), (2, 2.5, "su2_plaq_b2.5", 10),
-                         (3, 5.70, "su3_plaq_8^4_b5.70", 8), (3, 5.70, "su3_plaq_b5.70", 8), (3, 6.0, "su3_plaq_b6.00", 8)):
+                         (3, 5.70, "su3_plaq_8^4_b5.70", 8), (3, 5.70, "su3_plaq_b5.70", 8), (3, 6.0, "su3_plaq_b6.00", 8),
+                         # added 2026-12-05 (POST HOC): 12^4 runs planned after the 8^4 beta=6.0 failure (audit t31u)
+                         (3, 5.70, "su3_plaq_b5.70", 12), (3, 6.0, "su3_plaq_b6.00", 12)):
         z = get(N, L, b)
         if not z: continue
         ref = REFS[key]
@@ -447,7 +449,7 @@ def write_validation(V, out, nraw=None, njobs=None):
     now = datetime.datetime.now().strftime("%Y-%m-%d %H:%M %Z") or ""
     # prespecified flag (added 2026-12-04 after review t29u; reporting only, validation() untouched):
     # the only check added after data were seen is the SU(2) beta=2.5 plaquette on 10^4 (see provenance section).
-    POSTHOC = ("SU(2) plaquette beta=2.5, 10^4",)
+    POSTHOC = ("SU(2) plaquette beta=2.5, 10^4", "SU(3) plaquette beta=5.7, 12^4", "SU(3) plaquette beta=6.0, 12^4")
     for v in V:
         v["prespecified"] = not v["check"].startswith(POSTHOC)
     rows = ["| # | Check | Measured | Reference | Criterion | Result | prespecified | Source |", "|---|---|---|---|---|---|---|---|"]
@@ -485,7 +487,7 @@ How to read the table:
   The β=2.5 SU(2) plaquette is the clearest example: 8^4 is high by several σ, and 10^4 agrees.
 * String tension from Creutz ratios χ(R,R) with R ≤ 4 is **qualitative**. χ(R,R) approaches σa² from above as R grows, and a proper
   extraction needs smeared large-T loops or a potential fit, which this build does not do.
-* The SU(3) β = 6.0 plaquette FAIL on 8^4 (about 7σ) has an **unresolved cause** (RESULTS.md §7b–7d). Thermalisation, error estimation and normalisation are ruled out. Finite size, including periodic-box effects in a box about 0.75 fm across, is plausible but not demonstrated. A 12^4 run (prepared, not run) is decisive.
+* The SU(3) β = 6.0 plaquette FAIL on 8^4 (about 7σ) stays a measured FAIL on that volume. Its cause is a **finite-volume effect, confirmed by 12^4 agreement with the 32^4 reference** (RESULTS.md §7e). The evidence is one 12^4 cold-start run (600 measurements, N_eff ≈ 350). The 12^4 checks at β = 5.7 and 6.0 were added after the 8^4 failure, so they are flagged `prespecified = false` and excluded from the pass rate.
 * Every check row carries a `prespecified` boolean. Pass rates are quoted over pre-specified checks only.
 * The deconfinement check locates the Polyakov-susceptibility maximum on a coarse β grid without reweighting. It is a ±0.03 check, not
   a determination of β_c.
@@ -507,11 +509,15 @@ Checks are named below rather than numbered, because the table numbering shifts 
   * #14, area law.
   * The parent brief that set the work running also listed these checks: strong and weak coupling, published plaquettes, β_c and string tension.
 * **Not provable from the files:** the exact tolerances (3σ combined; ±30% for Creutz ratios; series-truncation allowances) as they stood before the data. Both failures (#8, #13) were already present in the first analysis output (≈20:35), and their criteria have not been changed since.
-* **SU(3) checks: all 13 pre-specified, and here it is provable from git.** The `validation()` function, including every SU(3) check, its reference key and its tolerance, is byte-identical to its version in commit 7c8b378. That commit was made at 20:40 EST, before the first SU(3) data file was written at 21:00 EST. The SU(3) references in refs.py date from 18:56, and `jobs_su3.json` was last modified at 19:59.
+* **SU(3) checks: the original 13 are pre-specified, and here it is provable from git.** Apart from the two post-hoc 12^4 rows added on 2026-12-05 (below), the `validation()` function, including every original SU(3) check, its reference key and its tolerance, is identical to its version in commit 7c8b378. That commit was made at 20:40 EST, before the first SU(3) data file was written at 21:00 EST. The SU(3) references in refs.py date from 18:56, and `jobs_su3.json` was last modified at 19:59.
   * The two SU(3) failures were therefore pre-specified: the β = 6.0 plaquette on 8^4 against 32^4, and the β = 5.6 Creutz ratio against the 8^4 Edwards–Heller–Klassen value (executor-read).
   * SU(3) score: **11 of 13 PASS**, all pre-specified.
   * The 4^4 and 6^4 SU(3) plaquettes at β = 5.7 and 6.0 are **not** validation checks. They are reported in RESULTS.md only as a finite-size illustration.
-* **Added after seeing data:** **#9**, the β = 2.5 plaquette on 10^4, written at about 20:38 after #8 failed. The 10^4 job itself was pre-planned as a volume-scan job. Without #9 the pre-specified count is **11 of 13 PASS**.
+* **Added after seeing data (SU(3), 2026-12-05):**
+  * The SU(3) plaquette checks on **12^4 at β = 6.0 (vs 32^4) and β = 5.7 (vs 16^4)**.
+  * The 12^4 jobs were specified in audit 3 (commit 400fa95), after the 8^4 β = 6.0 failure, and run on 2026-12-05 (finished 09:38 EST).
+  * The criterion is the same |diff| < 3σ_combined as the pre-specified plaquette checks. Both are flagged `prespecified = false`.
+* **Added after seeing data (SU(2)):** **#9**, the β = 2.5 plaquette on 10^4, written at about 20:38 after #8 failed. The 10^4 job itself was pre-planned as a volume-scan job. Without #9 the pre-specified count is **11 of 13 PASS**.
 
 ## Pending
 """ + ("".join(f"* {p}\n" for p in pending) if pending else "* none\n"))

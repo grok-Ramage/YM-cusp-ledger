@@ -1,8 +1,8 @@
 # Lattice SU(2)/SU(3) Wilson-action Monte Carlo: V_eff(x) curvature test
 
-**Status (2026-12-04, 22:15 EST): complete. All 56 SU(2) jobs and all 46 SU(3) jobs were analysed.** Validation: SU(2) 12 of 14 PASS (11 of 13 counting only pre-specified checks); SU(3) 11 of 13 PASS, all pre-specified. Reclassification (stated explicitly): the SU(2) total was reported as 12/14 and is 11/13 counting only pre-specified checks. The one check marked `prespecified = false` is the **SU(2) β = 2.5 plaquette on 10^4 vs 16^4/32^4 (a PASS)**. It was written into `validation()` at about 20:38 EST, after the pre-specified 8^4 β = 2.5 check had failed, and first committed in **7c8b378** (20:40 EST). The 10^4 job itself was pre-planned as a volume-scan run. Recomputed from `results/validation.json`:
+**Status (2026-12-04, 22:15 EST): complete. All 56 SU(2) jobs and all 46 SU(3) jobs were analysed. Update 2026-12-05 (about 10:30 EST): two post-hoc SU(3) 12^4 jobs were added, 104 raw files in total (§7e).** Validation: SU(2) 12 of 14 PASS (11 of 13 counting only pre-specified checks); SU(3) 11 of 13 PASS, all pre-specified. Reclassification (stated explicitly): the SU(2) total was reported as 12/14 and is 11/13 counting only pre-specified checks. The one check marked `prespecified = false` is the **SU(2) β = 2.5 plaquette on 10^4 vs 16^4/32^4 (a PASS)**. It was written into `validation()` at about 20:38 EST, after the pre-specified 8^4 β = 2.5 check had failed, and first committed in **7c8b378** (20:40 EST). The 10^4 job itself was pre-planned as a volume-scan run. Recomputed from `results/validation.json`:
 - SU(2): 13 pre-specified checks, 11 PASS. The FAILs are the β = 2.5 plaquette on 8^4 and the β = 2.5 Creutz ratio; plus 1 post-hoc PASS.
-- SU(3): 13 checks, all pre-specified, 11 PASS. The FAILs are the β = 6.0 plaquette on 8^4 and the β = 5.6 Creutz ratio.
+- SU(3): 13 pre-specified checks, 11 PASS. The FAILs are the β = 6.0 plaquette on 8^4 and the β = 5.6 Creutz ratio. Two post-hoc PASSes were added on 2026-12-05: the 12^4 plaquettes at β = 5.7 and 6.0 (§7e). They show that the 8^4 β = 6.0 FAIL is a finite-volume effect.
 - The identical 11/13 figures are a coincidence, not a copy error.
 
 Every check now carries a boolean `prespecified` column in `results/VALIDATION.md`, and the pass rate that counts is computed over pre-specified checks only: SU(2) 11/13, SU(3) 11/13, total 22/26.
@@ -17,10 +17,11 @@ Plots: every figure exists as PNG and SVG. On GitHub only the SVGs are committed
   - the sign change of the Z3 × C-symmetrised 2D Polyakov-loop curvature at P = 0, bracketing β_c = 5.6925 (Boyd96);
   - the Z3 three-lobe structure in the raw complex-plane distribution.
 - **The first-order character of the SU(3) transition is known from the literature.** These small-volume runs (Nt = 4, Ns ≤ 10) can neither confirm nor refute it. The power test in §7d shows that the expected barrier is below what this pipeline can resolve at these volumes and statistics.
+- **β = 6.0 plaquette (update 2026-12-05):** the 8^4 FAIL is a finite-volume effect, confirmed by one 12^4 run that agrees with the 32^4 reference (§7e; post-hoc check, excluded from the pass rate).
 - **Ledger:** nothing changes. The notes files were not edited. The SU(3) deconfinement row stays "first order, established in the literature". The cusp question stays at "no cusp normal form identified".
 
 ## Per-check validation table (source: `results/validation.json`)
-Every check is defined in `validation()` in `code/ym/analysis.py`, first committed in **7c8b378** (2026-12-04 20:40 EST). The function body is unchanged since then. The post-hoc SU(2) 10^4 check was written about 20:38 EST, after the 8^4 β = 2.5 check had failed, and first committed in the same commit 7c8b378. Pass rates count pre-specified checks only: **SU(2) 11/13, SU(3) 11/13.**
+Every original check is defined in `validation()` in `code/ym/analysis.py`, first committed in **7c8b378** (2026-12-04 20:40 EST), and unchanged since then. The post-hoc SU(2) 10^4 check was written about 20:38 EST, after the 8^4 β = 2.5 check had failed, and first committed in the same commit 7c8b378. The two post-hoc SU(3) 12^4 checks were added on 2026-12-05 in **5f11448**, after the 8^4 β = 6.0 failure. Pass rates count pre-specified checks only: **SU(2) 11/13, SU(3) 11/13** (post-hoc rows: 3, all PASS).
 
 | # | Check | Measured | Reference | Result | prespecified | defining commit |
 |---|---|---|---|---|---|---|
@@ -41,16 +42,18 @@ Every check is defined in `validation()` in `code/ym/analysis.py`, first committ
 | 15 | SU(3) plaquette beta=5.7, 8^4 vs 8^4 | 0.549303 ± 0.000299 | 0.549189 ± 1.8e-05 | PASS | true | 7c8b378 |
 | 16 | SU(3) plaquette beta=5.7, 8^4 vs 16^4 | 0.549303 ± 0.000299 | 0.549214 ± 2.9e-05 | PASS | true | 7c8b378 |
 | 17 | SU(3) plaquette beta=6.0, 8^4 vs 32^4 | 0.594421 ± 0.000099 | 0.5936846 ± 3.9e-06 | FAIL | true | 7c8b378 |
-| 18 | SU(2) thermalisation: hot vs cold start, beta=2.25, 8^4 | cold 0.58612 ± 0.00016, hot 0.58641 ± 0.00015 | equal | PASS | true | 7c8b378 |
-| 19 | SU(3) thermalisation: hot vs cold start, beta=5.7, 8^4 | cold 0.54930 ± 0.00030, hot 0.54892 ± 0.00023 | equal | PASS | true | 7c8b378 |
-| 20 | SU(2) deconfinement Nt=4: Polyakov-susceptibility peak (largest Ns=16) | Ns=6: 2.600; Ns=8: 2.299; Ns=12: 2.308; Ns=16: 2.300 | beta_c(Ns->inf) = 2.29895 ± 0.0001 | PASS | true | 7c8b378 |
-| 21 | SU(3) deconfinement Nt=4: Polyakov-susceptibility peak (largest Ns=10) | Ns=6: 5.827; Ns=8: 5.679; Ns=10: 5.678 | beta_c(Ns->inf) = 5.6925 ± 0.0002 | PASS | true | 7c8b378 |
-| 22 | SU(2) string tension beta=2.3, 8^4: largest well-measured Creutz ratio chi(4,4) | chi(2,2) = 0.3184 ± 0.0006, chi(3,3) = 0.2227 ± 0.0026, chi(4,4) = 0.1577 ± 0.0193 | sigma a^2 = 0.1362 (a sqrt(sigma) = 0.369(0.003), 10^4) | PASS | true | 7c8b378 |
-| 23 | SU(2) string tension beta=2.5, 8^4: largest well-measured Creutz ratio chi(4,4) | chi(2,2) = 0.2110 ± 0.0004, chi(3,3) = 0.1041 ± 0.0011, chi(4,4) = 0.0524 ± 0.0032 | sigma a^2 = 0.0363 (a sqrt(sigma) = 0.1905(0.0008), 32^4) | FAIL | true | 7c8b378 |
-| 24 | SU(3) string tension beta=5.6, 8^4: largest well-measured Creutz ratio chi(3,3) | chi(2,2) = 0.4512 ± 0.0010, chi(3,3) = 0.3498 ± 0.0048, chi(4,4) = 0.3425 ± 0.1098 | sigma a^2 = 0.2504 (a sqrt(sigma) = 0.5004(0.0023), 8^4) | FAIL | true | 7c8b378 |
-| 25 | SU(3) string tension beta=5.7, 8^4: largest well-measured Creutz ratio chi(4,4) | chi(2,2) = 0.3723 ± 0.0013, chi(3,3) = 0.2522 ± 0.0029, chi(4,4) = 0.1715 ± 0.0309 | sigma a^2 = 0.1505 (a sqrt(sigma) = 0.3879(0.0039), 16^3x32) | PASS | true | 7c8b378 |
-| 26 | SU(2) area law at beta=2.3, 8^4: chi(2,2), chi(3,3) > 0 | 0.3184 ± 0.0006, 0.2227 ± 0.0026, 0.1577 ± 0.0193 | area law => chi(R,R) -> sigma a^2 > 0; perimeter law => chi -> 0 | PASS | true | 7c8b378 |
-| 27 | SU(3) area law at beta=5.7, 8^4: chi(2,2), chi(3,3) > 0 | 0.3723 ± 0.0013, 0.2522 ± 0.0029, 0.1715 ± 0.0309 | area law => chi(R,R) -> sigma a^2 > 0; perimeter law => chi -> 0 | PASS | true | 7c8b378 |
+| 18 | SU(3) plaquette beta=5.7, 12^4 vs 16^4 | 0.549094 ± 0.000090 | 0.549214 ± 2.9e-05 | PASS | false | 5f11448 |
+| 19 | SU(3) plaquette beta=6.0, 12^4 vs 32^4 | 0.593658 ± 0.000044 | 0.5936846 ± 3.9e-06 | PASS | false | 5f11448 |
+| 20 | SU(2) thermalisation: hot vs cold start, beta=2.25, 8^4 | cold 0.58612 ± 0.00016, hot 0.58641 ± 0.00015 | equal | PASS | true | 7c8b378 |
+| 21 | SU(3) thermalisation: hot vs cold start, beta=5.7, 8^4 | cold 0.54930 ± 0.00030, hot 0.54892 ± 0.00023 | equal | PASS | true | 7c8b378 |
+| 22 | SU(2) deconfinement Nt=4: Polyakov-susceptibility peak (largest Ns=16) | Ns=6: 2.600; Ns=8: 2.299; Ns=12: 2.308; Ns=16: 2.300 | beta_c(Ns->inf) = 2.29895 ± 0.0001 | PASS | true | 7c8b378 |
+| 23 | SU(3) deconfinement Nt=4: Polyakov-susceptibility peak (largest Ns=10) | Ns=6: 5.827; Ns=8: 5.679; Ns=10: 5.678 | beta_c(Ns->inf) = 5.6925 ± 0.0002 | PASS | true | 7c8b378 |
+| 24 | SU(2) string tension beta=2.3, 8^4: largest well-measured Creutz ratio chi(4,4) | chi(2,2) = 0.3184 ± 0.0006, chi(3,3) = 0.2227 ± 0.0026, chi(4,4) = 0.1577 ± 0.0193 | sigma a^2 = 0.1362 (a sqrt(sigma) = 0.369(0.003), 10^4) | PASS | true | 7c8b378 |
+| 25 | SU(2) string tension beta=2.5, 8^4: largest well-measured Creutz ratio chi(4,4) | chi(2,2) = 0.2110 ± 0.0004, chi(3,3) = 0.1041 ± 0.0011, chi(4,4) = 0.0524 ± 0.0032 | sigma a^2 = 0.0363 (a sqrt(sigma) = 0.1905(0.0008), 32^4) | FAIL | true | 7c8b378 |
+| 26 | SU(3) string tension beta=5.6, 8^4: largest well-measured Creutz ratio chi(3,3) | chi(2,2) = 0.4512 ± 0.0010, chi(3,3) = 0.3498 ± 0.0048, chi(4,4) = 0.3425 ± 0.1098 | sigma a^2 = 0.2504 (a sqrt(sigma) = 0.5004(0.0023), 8^4) | FAIL | true | 7c8b378 |
+| 27 | SU(3) string tension beta=5.7, 8^4: largest well-measured Creutz ratio chi(4,4) | chi(2,2) = 0.3723 ± 0.0013, chi(3,3) = 0.2522 ± 0.0029, chi(4,4) = 0.1715 ± 0.0309 | sigma a^2 = 0.1505 (a sqrt(sigma) = 0.3879(0.0039), 16^3x32) | PASS | true | 7c8b378 |
+| 28 | SU(2) area law at beta=2.3, 8^4: chi(2,2), chi(3,3) > 0 | 0.3184 ± 0.0006, 0.2227 ± 0.0026, 0.1577 ± 0.0193 | area law => chi(R,R) -> sigma a^2 > 0; perimeter law => chi -> 0 | PASS | true | 7c8b378 |
+| 29 | SU(3) area law at beta=5.7, 8^4: chi(2,2), chi(3,3) > 0 | 0.3723 ± 0.0013, 0.2522 ± 0.0029, 0.1715 ± 0.0309 | area law => chi(R,R) -> sigma a^2 > 0; perimeter law => chi -> 0 | PASS | true | 7c8b378 |
 
 ## 1. How x is defined, and exactly which version each column uses
 The ledger note `notes/collective_coordinate_and_FRG.md` §1 defines the Wilson-loop coordinate as
@@ -257,9 +260,10 @@ B4(|P|) = ⟨|P|⁴⟩/⟨|P|²⟩². It is 2 for a 2D Gaussian centred on 0, an
 | 4 | 0.55958(55) | 0.59692(39) |
 | 6 | 0.54990(38) | 0.59468(17) |
 | 8 | 0.54930(30) | 0.59442(10) |
+| 12 (post hoc, §7e) | 0.549094(90) | 0.593658(44) |
 | Reference | 0.549214(29) on 16^4 | 0.5936846(39) on 32^4 |
 
-The plaquette approaches the reference monotonically from above. At β = 6.0 the 8^4 value is still 7σ high. It is the pre-specified validation FAIL and is reported as measured. **After the post-hoc audit (§7b) the cause is unresolved:** thermalisation and error estimates are ruled out and there is no sign of a normalisation bug, but finite size is plausible rather than demonstrated. The earlier wording, "this is a finite-size effect", overstated it.
+At β = 6.0 the 8^4 value is still 7σ high. It is the pre-specified validation FAIL and is reported as measured. **Update 2026-12-05 (§7e): finite-volume effect, confirmed by 12^4 agreement with the 32^4 reference** (12^4: 0.593658(44), −0.6σ). This rests on one 12^4 cold-start run, so the mechanism on 8^4 is not identified. Between the audit rounds (§7b–7d) the cause was listed as unresolved, and that was the right label without a larger volume.
 
 ## 7b. SU(3) audit after Thomas's review t29u (2026-12-04, about 22:30 EST). POST HOC and exploratory
 Code: `code/ym/su3_audit.py`. It uses existing raw data only. Full tables: `results/review/su3_audit/su3_audit.md`. Plots are in `results/review/su3_audit/`.
@@ -277,7 +281,7 @@ Code: `code/ym/su3_audit.py`. It uses existing raw data only. Full tables: `resu
   - So there is no sign of direction-0 ordering, which weakens the partial-ordering explanation. Ordering along one of directions 1–3 would mix into both groups and is not excluded.
 - **β_c(Nt = 8) source:** 6.0609(9) on 32³×8 and 6.0625 at infinite volume, Boyd et al., Nucl. Phys. B469 (1996) 419, hep-lat/9602007, Table 1 (REFERENCES.md §4). An 8^4 box has aspect ratio 1, so near β = 6.0 it sits in a broad crossover regime, not at a sharp transition.
 - **Periodic-box finite-volume effect (possible, not tested).** The physical box is small. Guagnelli, Sommer & Wittig, Nucl. Phys. B535 (1998) 389, hep-lat/9806005, Eq. (2.19) gives ln(a/r0) = −1.6805 at β = 6.0, so r0/a = 5.37. With r0 ≈ 0.5 fm (their Eq. (1.1) convention), a ≈ 0.093 fm and 8a ≈ 0.75 fm. At β = 5.7 the same formula gives r0/a ≈ 2.93, a ≈ 0.17 fm and 8a ≈ 1.4 fm. Periodic-box effects on the Polyakov loops and the plaquette are therefore plausible at β = 6.0 even below any transition. That is a finite-volume story, not necessarily a transition story.
-- **Verdict: unresolved.** Thermalisation, error estimation and normalisation are ruled out, so it is not a bug in those. Finite size is plausible but not supported by a clean trend. Settling it needs a 12^4 or 16^4 run at β = 6.0. That was not run here.
+- **Verdict at the time of this audit: unresolved.** Thermalisation, error estimation and normalisation are ruled out, so it is not a bug in those. Finite size was plausible but not supported by a clean trend. **Superseded by §7e (2026-12-05):** a 12^4 run agrees with the 32^4 reference at −0.6σ, so the 8^4 failure is a finite-volume effect. The 8^4 FAIL itself stands as measured.
 - **The β = 5.7 pass holds up.** Dropping 50% of the measurements gives 0.549431. Hot vs cold: 0.548918(236) vs 0.549303(281), a 1.0σ difference. The hot run rises to 0.549301 after a 50% drop, so it was still relaxing slightly from below. τ_int is 3.9 (cold) and 2.7 (hot), and the blocking errors plateau at about 3×10⁻⁴.
 - Plot: `results/review/su3_audit/plaquette_history_zt.png`.
 
@@ -301,7 +305,7 @@ Code: `code/ym/su3_audit.py`. It uses existing raw data only. Full tables: `resu
 - **χ_max: inconclusive (non-ergodic points, pre-asymptotic volumes).** Near the peak, Ns = 8 and 10 at 5.70 and Ns = 6, 8 and 10 at 5.72 are non-ergodic. A stuck run samples only intra-sector fluctuations, so its χ is biased low, and reweighting from a run that does not visit all states is not valid. The part-1 reweighted fit (g = 2.30 ± 0.20) is superseded, and **no claim that Ns³ is disfavoured is made**. No exponent is quoted as a result. (Appendix note: a refit on ergodic, unreweighted grid maxima gives a non-discriminating lower-bound slope; it is listed only in `results/review/su3_audit/su3_audit2.md` §3.)
 - Plot: `results/review/su3_audit/B4_vs_beta_and_chimax_vs_Ns.png`. The reweighted curve in its right panel is superseded.
 
-**Bottom line.** The SU(3) transition order: first order is known from the literature, and these small-volume runs can neither confirm nor refute it (§7d power test). The β = 6.0 plaquette FAIL stays a FAIL, with cause unresolved.
+**Bottom line.** The SU(3) transition order: first order is known from the literature, and these small-volume runs can neither confirm nor refute it (§7d power test). The β = 6.0 plaquette FAIL stays a FAIL on 8^4. Its cause is a finite-volume effect, confirmed by the 12^4 run (§7e).
 
 ## 7c. SU(3) audit part 2 (after Thomas's review t30u, about 22:55 EST). POST HOC
 Full tables: `results/review/su3_audit/su3_audit2.md`. Code: `code/ym/su3_audit2.py`.
@@ -382,7 +386,7 @@ Full tables: `results/review/su3_audit/su3_audit3.md`. Code: `code/ym/su3_audit3
 - The part-1 rule (raw flips) labelled Ns = 6 at 5.90 ergodic. The part-2 dwell rule labels it non-ergodic (10 raw flips, 4 dwell-filtered).
 - Ns = 6 at 5.75 stays **borderline** (14 raw flips, 5 dwell-filtered).
 
-**For the decisive 12^4 run (prepared, NOT run).**
+**For the decisive 12^4 run (prepared here; run on 2026-12-05 at Thomas's request, results in §7e).**
 - `code/ym/run.py` now also stores all six plane averages (`plaq_planes`) and the Polyakov loop in all four directions (`poly_dirs`). A smoke test on 4^4 passed: the plane mean equals the plaquette and direction 0 equals the old `poly`. On a cold start all four directions give 1.
 - The job spec is `code/jobs_su3_L12.json`, generated by `code/make_jobs_L12.py`:
   - SU(3) 12^4 at β = 6.0 and 5.7;
@@ -391,6 +395,77 @@ Full tables: `results/review/su3_audit/su3_audit3.md`. Code: `code/ym/su3_audit3
   - Inputs: a 12^4 heat-bath+OR sweep takes 1.52 s against 0.227 s on 8^4, measured on this box; the production 8^4 runs took 485 s for 1500 sweeps, a measurement overhead of about 1.4×.
   - That gives about 1700 × 1.52 × 1.4 ≈ 3600 s, **about 1 hour per job on one core**.
   - The two jobs run in parallel on 8 cores, so about 1–1.5 hours wall time (allowing for contention).
+
+## 7e. SU(3) 12^4 follow-up (2026-12-05, run finished 09:38 EST). POST HOC
+Code: `code/ym/su3_L12.py`. Full tables: `results/review/su3_L12/su3_L12.md`. Plot: `results/review/su3_L12/plaq_vs_L_b6.0.svg` (and `.png`).
+
+**What was run.**
+- Jobs: `su3_zt_L12_b6.000_cold` (4884 s) and `su3_zt_L12_b5.700_cold` (4878 s), from `code/jobs_su3_L12.json`.
+- Each job: one cold start, 500 thermalisation sweeps, then 600 measurements, one every 2 sweeps.
+- New observables: the six plane averages and the Polyakov loop along all four directions.
+- These checks were planned **after** the 8^4 β = 6.0 failure, so both 12^4 validation rows carry `prespecified = false`.
+  - Validation rows: #18 (β = 5.7) and #19 (β = 6.0) in `results/VALIDATION.md`.
+  - Defining commit: 5f11448.
+  - The criterion is unchanged: |diff| < 3σ_combined.
+
+**Plaquette.** Errors are from the pipeline's blocked bootstrap, with block = ceil(4τ_int) and 200 resamples. In brackets is the τ-corrected naive error, σ_naive·√(2τ_int), which `su3_audit2.md` also reports.
+
+| β | 12^4 ⟨P⟩ | τ_int | N_eff | reference | diff |
+|---|---|---|---|---|---|
+| 6.0 | 0.593658(44) [49] | 0.86 | ≈ 347 | 0.5936846(39), 32^4 (Boyd96 Table 5) | −0.62σ [−0.55σ] |
+| 5.7 | 0.549094(90) [104] | 1.96 | ≈ 153 | 0.549214(29), 16^4 (Boyd96 Table 4) | −1.27σ [−1.1σ] |
+
+**Thermalisation cuts.** Dropping the first 0 / 10 / 25 / 50% of the measurements gives:
+- **β = 6.0:** 0.593658 / 0.593677 / 0.593661 / 0.593634, i.e. −0.62 / −0.18 / −0.48 / −0.91σ. All are consistent with the reference.
+- **β = 5.7:** 0.549094 / 0.549142 / 0.549162 / 0.549320, i.e. −1.27 / −0.77 / −0.52 / +0.89σ. The early part sits slightly low, and dropping 50% moves the value to the other side of the reference. This is a sign of slow drift at τ_int ≈ 2 with only 600 measurements. All cuts are within 1.3σ.
+
+**Six plane averages** (μν, with direction 0 as the time direction in the job's dims):
+
+| plane | β = 6.0 | β = 5.7 |
+|---|---|---|
+| 01 | 0.593678(64) | 0.549105(94) |
+| 02 | 0.593674(64) | 0.549003(85) |
+| 03 | 0.593697(69) | 0.549094(97) |
+| 12 | 0.593704(61) | 0.549120(84) |
+| 13 | 0.593647(73) | 0.549202(97) |
+| 23 | 0.593545(65) | 0.549040(99) |
+| max − min | 0.000160 | 0.000198 |
+| t − s | +51(51)×10⁻⁶ | −53(54)×10⁻⁶ |
+
+The largest single-plane deviation from the six-plane mean is 1.75σ (plane 23 at β = 6.0). There is no orientation dependence.
+
+**Polyakov loop along all four directions:**
+
+| μ | ⟨abs P_μ⟩, β = 6.0 | ⟨abs P_μ⟩, β = 5.7 |
+|---|---|---|
+| 0 | 0.00782(16) | 0.00715(15) |
+| 1 | 0.00787(14) | 0.00697(16) |
+| 2 | 0.00765(17) | 0.00715(16) |
+| 3 | 0.00757(18) | 0.00715(15) |
+
+- All four directions agree. Re P_μ is consistent with 0 within 2.6σ in every direction.
+- The 12^4 box is confined and isotropic at both β. On 8^4 at β = 6.0 the value was ⟨abs P_0⟩ = 0.030.
+
+**Volume trend at β = 6.0** (cold starts):
+
+| L | ⟨P⟩ | from 32^4 ref |
+|---|---|---|
+| 4 | 0.596922(385) | +8.4σ |
+| 6 | 0.594681(171) | +5.8σ |
+| 8 | 0.594421(99) | +7.4σ |
+| 12 | 0.593658(44) | −0.6σ |
+
+**Verdict on the β = 6.0 8^4 failure: a finite-volume effect, confirmed by 12^4 agreement with the 32^4 reference.**
+- The 8^4 FAIL stays in VALIDATION.md as a measured, pre-specified failure on that volume.
+- **What is confirmed:** with the same code, normalisation and β, the 12^4 value agrees with the 32^4 value, while 8^4 does not. That rules out a code or β-dependent bug.
+- **What is not resolved:**
+  - which finite-volume mechanism operates on 8^4 (periodic-box effects at 8a ≈ 0.75 fm, or partial ordering near β_c(Nt = 8) = 6.0625);
+  - why the 6→8 step is small and the 8→12 step large.
+- **Caveat:** the evidence is one 12^4 cold-start run per β, with no hot-start partner and N_eff ≈ 347 at β = 6.0.
+
+**Other 12^4 outputs.** The 12^4 runs also enter the local Wilson-loop CSVs (`results/curvature_local_*.csv`, `wilson_loops.csv`). All 8 new local histograms have a single maximum. All fixed-origin curvatures are positive (a = 0.39–0.72), with no informative a < 0. The SU(3) histogram count in §2d (70) refers to the pre-12^4 set.
+
+**Reproducibility note.** `su3_audit.py` draws its bootstrap resamples from one seeded stream in run order. Rerunning it with the 12^4 files present therefore shifts its error digits for existing rows by up to about 10%. Its committed output is kept as the round-1 (t29u) version. The 12^4 numbers are in `su3_L12.md`.
 
 ## 4. Volume dependence
 For the volume-averaged plaquette (Gaussian, so a>0 is trivial) a scales like the number of plaquettes: 1/(σ²·N_plaq) = 3.25(17) on 8^4 and 3.17(17) on 10^4 at β = 2.3, and 5.15(23) / 4.74(22) at β = 2.5 (`curvature_global_plaquette.csv`). For the Polyakov loop a/Ns³ goes from ≈ +0.6 to ≈ −0.1 through T_c. Use the barrier height of §3b for volume scaling, not a.
