@@ -129,15 +129,15 @@ rho(r) = counts in annulus / (N · 2 pi r dr), i.e. the |P| histogram divided by
 
 ## 4. Volume scaling (post hoc)
 
-### Binder cumulant B4 = <|P|^4>/<|P|^2>^2 (2 for a centred 2D Gaussian, 1 for a sharp ring); minimum over the beta grid
+### Binder cumulant B4 = <|P|^4>/<|P|^2>^2 (2 for a centred 2D Gaussian, 1 for a sharp ring); raw values (no reweighting) at each run's own beta
 
-| Ns | B4 by beta (5.60 … 5.90) | min B4 on grid | at beta |
+| Ns | B4 by beta (5.60 … 5.90) | min B4 on grid (ordered-side limit) | at beta |
 |---|---|---|---|
 | 6 | 5.50: 1.96(0.07), 5.60: 2.78(0.24), 5.65: 2.07(0.13), 5.68: 1.69(0.08), 5.70: 1.60(0.08), 5.72: 1.40(0.07), 5.75: 1.29(0.03), 5.80: 1.31(0.04), 5.90: 1.19(0.03) | 1.187(0.026) | 5.90 |
 | 8 | 5.50: 2.00(0.05), 5.60: 2.20(0.09), 5.65: 2.66(0.20), 5.68: 1.85(0.13), 5.70: 1.32(0.08), 5.72: 1.21(0.04), 5.75: 1.12(0.01), 5.80: 1.07(0.00), 5.90: 1.05(0.00) | 1.045(0.002) | 5.90 |
 | 10 | 5.50: 2.02(0.06), 5.60: 1.96(0.06), 5.65: 3.45(0.60), 5.68: 2.32(0.25), 5.70: 1.15(0.03), 5.72: 1.10(0.01), 5.75: 1.06(0.00), 5.80: 1.04(0.00), 5.90: 1.02(0.00) | 1.025(0.001) | 5.90 |
 
-For a complex (2D) order parameter B4(|P|) goes from 2 (disordered, centred Gaussian) to 1 (ordered ring/lobes); a dip below the ordered value would be the first-order signature in the |P|-variable. On this grid the minimum sits at the largest beta for every Ns (the ordered limit), so the grid does not resolve a first-order Binder minimum. The excursion **above** 2 at Ns=10 (β=5.65, 5.68) is the mixed-state signature reported in RESULTS.md §7.
+Convention (single, used throughout): B4 = <|P|^4>/<|P|^2>^2 = 2 for an isotropic 2D Gaussian, → 1 for a sharp ordered ring, > 2 for a mixture. The first-order signature is a **maximum above 2** near beta_c; the smallest value (last column) is just the ordered-side limit and carries no first-order information. The maxima, their significance and ergodicity flags are in `su3_audit2.md` §4 (Ns=10: 3.45(57) at β=5.65, raw, 2.5σ above 2). The earlier wording 'minimum not resolved' is withdrawn.
 
 ### chi_max vs Ns, with single-histogram (Ferrenberg–Swendsen) reweighting in the plaquette — added post hoc
 
@@ -149,7 +149,7 @@ chi = Ns³(<|P|²> − <|P|>²). Each run near beta_c (5.65, 5.68, 5.70, 5.72) i
 | 8 | 1.219 (5.68) | 1.349 | 0.086 | 5.6920 | 623 |
 | 10 | 1.815 (5.68) | 2.701 | 0.294 | 5.6850 | 42 |
 
-**Exponent fit** chi_max ∝ Ns^g over Ns = [6, 8, 10]: g = 2.30 ± 0.20 (χ² = 2.31 for 1 dof). Fixed-exponent comparisons: g = 3 (volume, first order) χ² = 15.0 (2 dof); g = 2 χ² = 4.7; g = 1.97 (3D Ising γ/ν, used here only as a generic second-order stand-in; SU(3) has no Ising universality class) χ² = 5.2.
+**Exponent fit (SUPERSEDED, see su3_audit2.md §3):** chi_max ∝ Ns^g over Ns = [6, 8, 10]: g = 2.30 ± 0.20 (χ² = 2.31 for 1 dof); fixed g = 3: χ² = 15.0, g = 2: χ² = 4.7. **This does not discriminate: the result is inconclusive (non-ergodic points, pre-asymptotic volumes).** Several runs near the peak are non-ergodic, and reweighting from a non-ergodic run is not valid; no statement that Ns³ is disfavoured is made.
 
 Cross-check without reweighting, using the largest grid value in 5.65–5.72 per Ns (0.75, 1.22, 1.81): unweighted slope g = 1.74. Excluding the unreliable Ns=10 reweighted point, the Ns=6→8 reweighted ratio gives g = 2.01.
 
