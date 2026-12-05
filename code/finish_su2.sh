@@ -20,6 +20,7 @@ python3 -m ym.analysis --raw "$RAW" --out ../results
 python3 -m ym.review --raw "$RAW" --out ../results/review   # checks from Thomas's review (SU(2) and SU(3))
 python3 -m ym.su3_firstorder --raw "$RAW" --out ../results/review   # exploratory first-order diagnostics (SU(3))
 python3 -m ym.su3_audit   # post hoc SU(3) audit after review t29u (plaquette, Z3 ergodicity, rotated |P|, B4, chi_max)
+python3 -m ym.su3_audit2  # post hoc part 2 after review t30u (Jacobian profile, dwell-filtered flips, B4 provenance, plaquette t/s split)
 cd ../results
 # SHA-384 of every result file that is committed (raw .npz are not committed; their sums go in a separate file)
 find . -type f \( -name '*.csv' -o -name '*.md' -o -name '*.json' -o -name '*.png' -o -name '*.svg' -o -name '*.log' \) \

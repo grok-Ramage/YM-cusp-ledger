@@ -169,7 +169,7 @@ md.append("")
 
 # ---------------------------------------------------------------- 4. volume scaling
 def B4(a): return np.mean(a ** 4) / np.mean(a ** 2) ** 2
-md += ["## 4. Volume scaling (post hoc)", "", "### Binder cumulant B4 = <|P|^4>/<|P|^2>^2 (2 for a centred 2D Gaussian, 1 for a sharp ring); minimum over the beta grid", "", "| Ns | B4 by beta (5.60 … 5.90) | min B4 on grid | at beta |", "|---|---|---|---|"]
+md += ["## 4. Volume scaling (post hoc)", "", "### Binder cumulant B4 = <|P|^4>/<|P|^2>^2 (2 for a centred 2D Gaussian, 1 for a sharp ring); raw values (no reweighting) at each run's own beta", "", "| Ns | B4 by beta (5.60 … 5.90) | min B4 on grid (ordered-side limit) | at beta |", "|---|---|---|---|"]
 fig, ax = plt.subplots(1, 2, figsize=(12, 4)); b4tab = {}
 for Ns in Nss:
     bs_, v, ve = [], [], []
@@ -180,7 +180,7 @@ for Ns in Nss:
     ax[0].errorbar(bs_, v, ve, marker="o", capsize=2, label=f"Ns={Ns}"); i = int(np.argmin(v)); b4tab[Ns] = (bs_[i], v[i], ve[i])
     md.append(f"| {Ns} | " + ", ".join(f"{b:.2f}: {x:.2f}({e:.2f})" for b, x, e in zip(bs_, v, ve)) + f" | {v[i]:.3f}({ve[i]:.3f}) | {bs_[i]:.2f} |")
 ax[0].axhline(2, color="k", ls=":"); ax[0].axhline(1, color="k", ls=":"); ax[0].set_xlabel("beta"); ax[0].set_ylabel("B4(|P|)"); ax[0].legend(); ax[0].set_title("B4 of |P| (note: 2D order parameter, decreasing step, no minimum expected below 1)")
-md += ["", "For a complex (2D) order parameter B4(|P|) goes from 2 (disordered, centred Gaussian) to 1 (ordered ring/lobes); a dip below the ordered value would be the first-order signature in the |P|-variable. On this grid the minimum sits at the largest beta for every Ns (the ordered limit), so the grid does not resolve a first-order Binder minimum. The excursion **above** 2 at Ns=10 (β=5.65, 5.68) is the mixed-state signature reported in RESULTS.md §7.", ""]
+md += ["", "Convention (single, used throughout): B4 = <|P|^4>/<|P|^2>^2 = 2 for an isotropic 2D Gaussian, → 1 for a sharp ordered ring, > 2 for a mixture. The first-order signature is a **maximum above 2** near beta_c; the smallest value (last column) is just the ordered-side limit and carries no first-order information. The maxima, their significance and ergodicity flags are in `su3_audit2.md` §4 (Ns=10: 3.45(57) at β=5.65, raw, 2.5σ above 2). The earlier wording 'minimum not resolved' is withdrawn.", ""]
 # chi with Ferrenberg-Swendsen single-histogram reweighting (post hoc)
 md += ["### chi_max vs Ns, with single-histogram (Ferrenberg–Swendsen) reweighting in the plaquette — added post hoc", "",
        "chi = Ns³(<|P|²> − <|P|>²). Each run near beta_c (5.65, 5.68, 5.70, 5.72) is reweighted with weight exp(Δβ · 6·Ns³·Nt · plaq) over |Δβ| ≤ 0.015 (inside the half grid spacing; beyond that the effective sample size collapses). chi_max = maximum over all reweighted curves; error = block-bootstrap spread of that maximum (100 resamples, every run resampled). The last column is the Kish effective size 1/Σw² of the reweighting weights (no autocorrelation correction); below ~100 the reweighted value is **not reliable**.", "",
@@ -217,7 +217,7 @@ W = 1 / ye ** 2; A = np.vstack([np.ones_like(x), x]).T; C = np.linalg.inv(A.T @ 
 gam, gerr = p[1], np.sqrt(C[1, 1])
 def chi2_fixed(k):
     c0 = np.sum(W * (y - k * x)) / W.sum(); return float(np.sum(W * (y - c0 - k * x) ** 2))
-md += ["", f"**Exponent fit** chi_max ∝ Ns^g over Ns = {Nss}: g = {gam:.2f} ± {gerr:.2f} (χ² = {chi2:.2f} for 1 dof). Fixed-exponent comparisons: g = 3 (volume, first order) χ² = {chi2_fixed(3):.1f} (2 dof); g = 2 χ² = {chi2_fixed(2):.1f}; g = 1.97 (3D Ising γ/ν, used here only as a generic second-order stand-in; SU(3) has no Ising universality class) χ² = {chi2_fixed(1.97):.1f}.", "",
+md += ["", f"**Exponent fit (SUPERSEDED, see su3_audit2.md §3):** chi_max ∝ Ns^g over Ns = {Nss}: g = {gam:.2f} ± {gerr:.2f} (χ² = {chi2:.2f} for 1 dof); fixed g = 3: χ² = {chi2_fixed(3):.1f}, g = 2: χ² = {chi2_fixed(2):.1f}. **This does not discriminate: the result is inconclusive (non-ergodic points, pre-asymptotic volumes).** Several runs near the peak are non-ergodic, and reweighting from a non-ergodic run is not valid; no statement that Ns³ is disfavoured is made.", "",
        "**Limitations:** the beta grid (0.02–0.03) is coarser than the expected first-order peak width (∝ 1/V); reweighting is only trusted within ±0.015 of each run; Ns ≤ 10 and N_eff ≈ 30–360 near beta_c; the Ns=10 run at 5.70 never left sector 0 (section 2). With weakly first-order SU(3) at Nt=4, Ns ≤ 10 is expected to look crossover-like. This test cannot separate first from second order.", ""]
 gy = []
 for Ns in Nss:
