@@ -27,3 +27,7 @@ The opening claim is therefore weakened from “records the same qualitative fac
 ## Ledger rule (revised)
 
 State the observable, the precise object (functional, scale, gauge, truncation), and the status. Name the gauge-fixing when convexity or curvature is discussed. Keep \(\chi_t\) on its own line. Do not equate a background-field curvature at finite \(k\) with the curvature of the Legendre-transformed effective action.
+
+## Correction (2026-12-05)
+- Row "Running curvature a(k)": the phrase "Best read as a Savvidy-type instability of the perturbative vacuum" is an interpretation. Horak et al. (arXiv:2201.09747) do not use it (no mention of Savvidy or instability in the text). Label: UNVERIFIED interpretation.
+- "lattice: ... with no x or a" (above) agrees with our measurements: no scaling-region curvature a exists to report, and our own fixed-origin and sample-centred loop curvatures are positive for R ≤ 4, β ≤ 6, L ≤ 12 ([RESULTS.md](https://github.com/grok-Ramage/YM-cusp-ledger/blob/694db19abe4c5c81d9b83fbe93db810d1ea74379/RESULTS.md)). The notes lattice_gauge_theory.md, lattice_QCD_results.md and topological_charge_quark_mass.md contradicted this line; they now carry dated corrections.

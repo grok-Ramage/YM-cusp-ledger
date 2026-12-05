@@ -25,7 +25,10 @@ When dynamical quarks are present, chiral perturbation theory predicts that the 
 ## 3. Relation to the cusp ledger
 
 - The topological charge density is gauge-invariant and can be used to define an additional collective coordinate (e.g. a centred, smeared topological density or the global charge on a fixed volume). Its effective potential is periodic in the vacuum angle \(\theta\) and develops a non-trivial minimum once \(\chi_t>0\).
-- In pure Yang–Mills the finite susceptibility is consistent with the same local instability of the symmetric point already recorded by the Wilson-loop and field-strength curvatures \(a<0\).
+- ~~In pure Yang–Mills the finite susceptibility is consistent with the same local instability of the symmetric point already recorded by the Wilson-loop and field-strength curvatures \(a<0\).~~
+
+> **Correction (2026-12-05):** **Not supported.** (1) No Wilson-loop curvature a<0 is recorded: our measured fixed-origin and sample-centred curvatures are positive for R ≤ 4, β ≤ 6, L ≤ 12 ([RESULTS.md](https://github.com/grok-Ramage/YM-cusp-ledger/blob/694db19abe4c5c81d9b83fbe93db810d1ea74379/RESULTS.md) §2, §2d, §7e); the FRG a<0 is only a qualitative reading of one figure. (2) By this repo's own formula ε(θ)=ε₀+χ_t(1−cos θ) (instanton_liquid_topological_susceptibility.md), χ_t>0 is a *positive* curvature of the vacuum energy in θ at θ=0, i.e. a stable minimum, in a different coordinate from the ledger's x. This is reasoning from the repo's formula, not a measurement by us.
+
 - The quark mass provides an external control axis, distinct from the FRG scale \(k\) or the lattice spacing, along which the topological curvature changes sign or magnitude. This must be kept separate in the ledger so that a change induced by \(m_q\) is not misread as a change in the pure-glue dynamics.
 
 ## 4. Scope

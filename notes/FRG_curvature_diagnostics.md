@@ -2,6 +2,9 @@
 
 The functional renormalisation group supplies a continuum, truncation-controlled window on the effective potential of a constant field strength. The curvature of that potential at the origin is the coefficient \(a\) of the consistency ledger.
 
+> **Correction (2026-12-05):** the authors of the cited calculation describe the result as qualitative and truncation-dependent (Horak et al.: “we restrict ourselves to a qualitative study”). "Truncation-controlled" should not be read as controlled error: no truncation error is quoted for a. The Horak numbers are ⟨F⟩²=0.98(11) GeV⁴ (minimum), 0.85(11) GeV⁴ (saddle), m_gap=0.312(27) GeV.
+
+
 ## 1. Background-field projection
 
 The effective average action is evaluated on a covariantly constant background field strength \(\bar F_{\mu\nu}^a\):
@@ -12,11 +15,17 @@ The flow is the Wetterich equation restricted to this ansatz. Ghost and gluon pr
 
 ## 2. Extraction of curvature
 
-In the truncation of Horak, Ihssen, Papavassiliou, Pawlowski, Weber & Wetterich (SciPost Phys. 13, 042 (2022), arXiv:2201.09747) the infrared potential possesses a non-trivial minimum at finite \(F\). Expanding about the symmetric point gives
+In the truncation of Horak, Ihssen, Papavassiliou, Pawlowski, Weber & Wetterich (SciPost Phys. 13, 042 (2022), arXiv:2201.09747) the infrared potential possesses a non-trivial minimum at finite \(F\). ~~Expanding about the symmetric point gives~~
+
+> **Correction (2026-12-05):** **Qualitative reading of Horak et al. Fig. 3, not a reported result; no number.** The paper reports a minimum (eq. 70, 0.98(11) GeV⁴) and an n⁸ saddle (eq. 71, 0.85(11) GeV⁴), not a curvature at F=0. Reading: W_eff falls from ≈0 at F²=0 to a minimum near F²≈1 GeV⁴, so in x ∝ √(F²) the curvature at the origin is negative if W is smooth in F. Not quantified.
+
 \[
 a\sim\partial_F^2\mathcal{W}_{\rm eff}(0)<0.
 \]
 The location of the minimum corresponds to a colour-octet condensate whose associated mass scale matches lattice determinations of the decoupling gluon mass. An earlier computation (Eichhorn, Gies & Pawlowski, arXiv:1010.2153) already demonstrated a non-trivial minimum for the field-strength invariant once the input propagators are infrared-finite.
+
+> **Correction (2026-12-05):** the Eichhorn–Gies–Pawlowski statement was not checked (paper not read): UNVERIFIED.
+
 
 ## 3. Running of the curvature
 
@@ -24,11 +33,17 @@ The scale-dependent curvature
 \[
 a(k)=\partial_F^2\mathcal{W}_k(0)
 \]
-starts positive in the ultraviolet (perturbative) regime and crosses zero at an intermediate scale of order \(\Lambda_{\rm QCD}\). The sign change is driven by the non-Abelian self-interaction once the regulators drop below the dynamically generated mass. Inside the truncation the infrared fixed point of the flow is the gapped minimum; the origin remains a local maximum.
+~~starts positive in the ultraviolet (perturbative) regime and crosses zero at an intermediate scale of order \(\Lambda_{\rm QCD}\). The sign change is driven by the non-Abelian self-interaction once the regulators drop below the dynamically generated mass. Inside the truncation the infrared fixed point of the flow is the gapped minimum; the origin remains a local maximum.~~
+
+> **Correction (2026-12-05):** **UNSOURCED.** Horak et al. show W_k(F²) for k = 1.5 → 0 GeV (Fig. 3) but we found no extracted a(k), no zero-crossing scale and no statement that the origin is a local maximum. Treat this paragraph as an unverified expectation.
+
 
 ## 4. Ledger reading and scope
 
-Under the coordinate convention \(x\propto\sqrt{F^2}-\langle\sqrt{F^2}\rangle\) the FRG produces \(a<0\). This is a local-instability diagnostic of the same type recorded by lattice Wilson-loop distributions and by the DSE decoupling solution. The result is truncation-dependent (background-field projection plus input propagators) and is entered in the ledger with that scope attached. It does not constitute a truncation-free continuum projection of the full measure onto the collective coordinate.
+Under the coordinate convention \(x\propto\sqrt{F^2}-\langle\sqrt{F^2}\rangle\) the FRG produces \(a<0\). ~~This is a local-instability diagnostic of the same type recorded by lattice Wilson-loop distributions and by the DSE decoupling solution.~~ The result is truncation-dependent (background-field projection plus input propagators) and is entered in the ledger with that scope attached. It does not constitute a truncation-free continuum projection of the full measure onto the collective coordinate.
+
+> **Correction (2026-12-05):** **CONTRADICTED/UNSOURCED.** Our lattice measurements give a>0 for Wilson loops at R ≤ 4, β ≤ 6, L ≤ 12 ([RESULTS.md](https://github.com/grok-Ramage/YM-cusp-ledger/blob/694db19abe4c5c81d9b83fbe93db810d1ea74379/RESULTS.md) §2, §2d, §7e); no scaling-region measurement exists in the literature we found; the DSE claim is UNVERIFIED. These are not three measurements of one quantity.
+
 
 ## References
 - Horak et al., SciPost Phys. 13, 042 (2022), arXiv:2201.09747.
