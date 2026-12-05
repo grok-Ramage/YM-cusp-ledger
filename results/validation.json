@@ -160,6 +160,26 @@
    "prespecified": true
   },
   {
+   "check": "SU(3) plaquette beta=5.7, 12^4 vs 16^4 \u2014 reference is a larger volume, so a finite-size shift on 12^4 is possible and is reported, not corrected",
+   "measured": "0.549094 \u00b1 0.000090",
+   "reference": "0.549214 \u00b1 2.9e-05",
+   "criterion": "|diff| < 3 sigma_combined",
+   "passed": true,
+   "source": "Boyd et al., NPB 469 (1996) 419, hep-lat/9602007, Table 4 (REFERENCES.md \u00a73)",
+   "diff_sigma": -1.2734408753687396,
+   "prespecified": false
+  },
+  {
+   "check": "SU(3) plaquette beta=6.0, 12^4 vs 32^4 \u2014 reference is a larger volume, so a finite-size shift on 12^4 is possible and is reported, not corrected",
+   "measured": "0.593658 \u00b1 0.000044",
+   "reference": "0.5936846 \u00b1 3.9e-06",
+   "criterion": "|diff| < 3 sigma_combined",
+   "passed": true,
+   "source": "Boyd et al., NPB 469 (1996) 419, hep-lat/9602007, Table 5 (REFERENCES.md \u00a73)",
+   "diff_sigma": -0.6198658804645681,
+   "prespecified": false
+  },
+  {
    "check": "SU(2) thermalisation: hot vs cold start, beta=2.25, 8^4",
    "measured": "cold 0.58612 \u00b1 0.00016, hot 0.58641 \u00b1 0.00015",
    "reference": "equal",
