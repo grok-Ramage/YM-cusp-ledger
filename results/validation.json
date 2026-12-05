@@ -6,7 +6,8 @@
    "reference": "0.12384 (series to beta^5; next term 1.1e-05)",
    "criterion": "|diff| < 3 sigma + 2*(next term) = 0.00033",
    "passed": true,
-   "source": "Denbleyker et al., PRD 78 (2008) 054503, arXiv:0807.0185, Eq.(15)+Table I: <P> = b/4 - b^3/96 + 7b^5/1536 - 31b^7/23040 + ... (REFERENCES.md \u00a71b)"
+   "source": "Denbleyker et al., PRD 78 (2008) 054503, arXiv:0807.0185, Eq.(15)+Table I: <P> = b/4 - b^3/96 + 7b^5/1536 - 31b^7/23040 + ... (REFERENCES.md \u00a71b)",
+   "prespecified": true
   },
   {
    "check": "SU(2) strong coupling, beta=1.0, 8^4",
@@ -14,7 +15,8 @@
    "reference": "0.24414 (series to beta^5; next term 1.3e-03)",
    "criterion": "|diff| < 3 sigma + 2*(next term) = 0.00299",
    "passed": true,
-   "source": "Denbleyker et al., PRD 78 (2008) 054503, arXiv:0807.0185, Eq.(15)+Table I: <P> = b/4 - b^3/96 + 7b^5/1536 - 31b^7/23040 + ... (REFERENCES.md \u00a71b)"
+   "source": "Denbleyker et al., PRD 78 (2008) 054503, arXiv:0807.0185, Eq.(15)+Table I: <P> = b/4 - b^3/96 + 7b^5/1536 - 31b^7/23040 + ... (REFERENCES.md \u00a71b)",
+   "prespecified": true
   },
   {
    "check": "SU(3) strong coupling, beta=1.0, 8^4",
@@ -22,7 +24,8 @@
    "reference": "0.06013 = single-plaquette u(beta), computed here by Weyl integration (leading order; corrections O(u^5))",
    "criterion": "|diff| < 3 sigma + 10 u^5 = 0.00018",
    "passed": true,
-   "source": "Leading strong-coupling result (standard; computed numerically in ym/analysis.py, no literature number used)"
+   "source": "Leading strong-coupling result (standard; computed numerically in ym/analysis.py, no literature number used)",
+   "prespecified": true
   },
   {
    "check": "SU(3) strong coupling, beta=2.0, 8^4",
@@ -30,7 +33,8 @@
    "reference": "0.12863 = single-plaquette u(beta), computed here by Weyl integration (leading order; corrections O(u^5))",
    "criterion": "|diff| < 3 sigma + 10 u^5 = 0.00056",
    "passed": true,
-   "source": "Leading strong-coupling result (standard; computed numerically in ym/analysis.py, no literature number used)"
+   "source": "Leading strong-coupling result (standard; computed numerically in ym/analysis.py, no literature number used)",
+   "prespecified": true
   },
   {
    "check": "SU(2) weak coupling, beta=4.0, 8^4",
@@ -38,7 +42,8 @@
    "reference": "0.80080 (3-loop series, infinite volume)",
    "criterion": "|diff| < 3 sigma + |c3|/beta^3 + finite-V zero-mode shift = 0.00239",
    "passed": true,
-   "source": "c1=(N^2-1)/4, c2 derived from FHK93 Eq.(B.1), c3 from Alles et al. PLB 324 (1994) 433, hep-lat/9306001, Table II (REFERENCES.md \u00a71c)"
+   "source": "c1=(N^2-1)/4, c2 derived from FHK93 Eq.(B.1), c3 from Alles et al. PLB 324 (1994) 433, hep-lat/9306001, Table II (REFERENCES.md \u00a71c)",
+   "prespecified": true
   },
   {
    "check": "SU(2) weak coupling, beta=6.0, 8^4",
@@ -46,7 +51,8 @@
    "reference": "0.87013 (3-loop series, infinite volume)",
    "criterion": "|diff| < 3 sigma + |c3|/beta^3 + finite-V zero-mode shift = 0.00076",
    "passed": true,
-   "source": "c1=(N^2-1)/4, c2 derived from FHK93 Eq.(B.1), c3 from Alles et al. PLB 324 (1994) 433, hep-lat/9306001, Table II (REFERENCES.md \u00a71c)"
+   "source": "c1=(N^2-1)/4, c2 derived from FHK93 Eq.(B.1), c3 from Alles et al. PLB 324 (1994) 433, hep-lat/9306001, Table II (REFERENCES.md \u00a71c)",
+   "prespecified": true
   },
   {
    "check": "SU(2) weak coupling, beta=8.0, 8^4",
@@ -54,7 +60,8 @@
    "reference": "0.90361 (3-loop series, infinite volume)",
    "criterion": "|diff| < 3 sigma + |c3|/beta^3 + finite-V zero-mode shift = 0.00035",
    "passed": true,
-   "source": "c1=(N^2-1)/4, c2 derived from FHK93 Eq.(B.1), c3 from Alles et al. PLB 324 (1994) 433, hep-lat/9306001, Table II (REFERENCES.md \u00a71c)"
+   "source": "c1=(N^2-1)/4, c2 derived from FHK93 Eq.(B.1), c3 from Alles et al. PLB 324 (1994) 433, hep-lat/9306001, Table II (REFERENCES.md \u00a71c)",
+   "prespecified": true
   },
   {
    "check": "SU(2) weak coupling, beta=12.0, 8^4",
@@ -62,7 +69,8 @@
    "reference": "0.93637 (3-loop series, infinite volume)",
    "criterion": "|diff| < 3 sigma + |c3|/beta^3 + finite-V zero-mode shift = 0.00013",
    "passed": true,
-   "source": "c1=(N^2-1)/4, c2 derived from FHK93 Eq.(B.1), c3 from Alles et al. PLB 324 (1994) 433, hep-lat/9306001, Table II (REFERENCES.md \u00a71c)"
+   "source": "c1=(N^2-1)/4, c2 derived from FHK93 Eq.(B.1), c3 from Alles et al. PLB 324 (1994) 433, hep-lat/9306001, Table II (REFERENCES.md \u00a71c)",
+   "prespecified": true
   },
   {
    "check": "SU(3) weak coupling, beta=8.0, 8^4",
@@ -70,7 +78,8 @@
    "reference": "0.72514 (3-loop series, infinite volume)",
    "criterion": "|diff| < 3 sigma + |c3|/beta^3 + finite-V zero-mode shift = 0.00597",
    "passed": true,
-   "source": "c1=(N^2-1)/4; c2 = (N^2-1)N^2(0.0204277-1/(32N^2)) evaluated at N=3 from FHK93 Eq.(B.1) [executor arithmetic]; c3 = 2.9605 from Alles et al. hep-lat/9306001 as quoted in REFERENCES.md \u00a71c"
+   "source": "c1=(N^2-1)/4; c2 = (N^2-1)N^2(0.0204277-1/(32N^2)) evaluated at N=3 from FHK93 Eq.(B.1) [executor arithmetic]; c3 = 2.9605 from Alles et al. hep-lat/9306001 as quoted in REFERENCES.md \u00a71c",
+   "prespecified": true
   },
   {
    "check": "SU(3) weak coupling, beta=12.0, 8^4",
@@ -78,7 +87,8 @@
    "reference": "0.82314 (3-loop series, infinite volume)",
    "criterion": "|diff| < 3 sigma + |c3|/beta^3 + finite-V zero-mode shift = 0.00181",
    "passed": true,
-   "source": "c1=(N^2-1)/4; c2 = (N^2-1)N^2(0.0204277-1/(32N^2)) evaluated at N=3 from FHK93 Eq.(B.1) [executor arithmetic]; c3 = 2.9605 from Alles et al. hep-lat/9306001 as quoted in REFERENCES.md \u00a71c"
+   "source": "c1=(N^2-1)/4; c2 = (N^2-1)N^2(0.0204277-1/(32N^2)) evaluated at N=3 from FHK93 Eq.(B.1) [executor arithmetic]; c3 = 2.9605 from Alles et al. hep-lat/9306001 as quoted in REFERENCES.md \u00a71c",
+   "prespecified": true
   },
   {
    "check": "SU(3) weak coupling, beta=20.0, 8^4",
@@ -86,7 +96,8 @@
    "reference": "0.89658 (3-loop series, infinite volume)",
    "criterion": "|diff| < 3 sigma + |c3|/beta^3 + finite-V zero-mode shift = 0.00043",
    "passed": true,
-   "source": "c1=(N^2-1)/4; c2 = (N^2-1)N^2(0.0204277-1/(32N^2)) evaluated at N=3 from FHK93 Eq.(B.1) [executor arithmetic]; c3 = 2.9605 from Alles et al. hep-lat/9306001 as quoted in REFERENCES.md \u00a71c"
+   "source": "c1=(N^2-1)/4; c2 = (N^2-1)N^2(0.0204277-1/(32N^2)) evaluated at N=3 from FHK93 Eq.(B.1) [executor arithmetic]; c3 = 2.9605 from Alles et al. hep-lat/9306001 as quoted in REFERENCES.md \u00a71c",
+   "prespecified": true
   },
   {
    "check": "SU(2) plaquette beta=2.25, 8^4 vs 8^4",
@@ -95,7 +106,8 @@
    "criterion": "|diff| < 3 sigma_combined",
    "passed": true,
    "source": "Vairinhos & de Forcrand, JHEP 12 (2014) 038, arXiv:1409.8442, Table 1 (S4 row, 1e5 configs, 8^4) [executor-read]",
-   "diff_sigma": -0.5078288405438816
+   "diff_sigma": -0.5078288405438816,
+   "prespecified": true
   },
   {
    "check": "SU(2) plaquette beta=2.5, 8^4 vs 16^4/32^4 \u2014 reference is a larger volume, so a finite-size shift on 8^4 is possible and is reported, not corrected",
@@ -104,7 +116,8 @@
    "criterion": "|diff| < 3 sigma_combined",
    "passed": false,
    "source": "Bali, Schilling & Schlichter, PRD 51 (1995) 5165, hep-lat/9409005, Table 7 (REFERENCES.md \u00a71a)",
-   "diff_sigma": 3.3249321693098595
+   "diff_sigma": 3.3249321693098595,
+   "prespecified": true
   },
   {
    "check": "SU(2) plaquette beta=2.5, 10^4 vs 16^4/32^4 \u2014 reference is a larger volume, so a finite-size shift on 10^4 is possible and is reported, not corrected",
@@ -113,7 +126,8 @@
    "criterion": "|diff| < 3 sigma_combined",
    "passed": true,
    "source": "Bali, Schilling & Schlichter, PRD 51 (1995) 5165, hep-lat/9409005, Table 7 (REFERENCES.md \u00a71a)",
-   "diff_sigma": 0.6721032405407193
+   "diff_sigma": 0.6721032405407193,
+   "prespecified": false
   },
   {
    "check": "SU(3) plaquette beta=5.7, 8^4 vs 8^4",
@@ -122,7 +136,8 @@
    "criterion": "|diff| < 3 sigma_combined",
    "passed": true,
    "source": "Vairinhos & de Forcrand, JHEP 12 (2014) 038, arXiv:1409.8442, Table 1 (S4 row, 1e5 configs, 8^4) [executor-read]",
-   "diff_sigma": 0.3799011109189562
+   "diff_sigma": 0.3799011109189562,
+   "prespecified": true
   },
   {
    "check": "SU(3) plaquette beta=5.7, 8^4 vs 16^4 \u2014 reference is a larger volume, so a finite-size shift on 8^4 is possible and is reported, not corrected",
@@ -131,7 +146,8 @@
    "criterion": "|diff| < 3 sigma_combined",
    "passed": true,
    "source": "Boyd et al., NPB 469 (1996) 419, hep-lat/9602007, Table 4 (REFERENCES.md \u00a73)",
-   "diff_sigma": 0.29560042225181055
+   "diff_sigma": 0.29560042225181055,
+   "prespecified": true
   },
   {
    "check": "SU(3) plaquette beta=6.0, 8^4 vs 32^4 \u2014 reference is a larger volume, so a finite-size shift on 8^4 is possible and is reported, not corrected",
@@ -140,7 +156,8 @@
    "criterion": "|diff| < 3 sigma_combined",
    "passed": false,
    "source": "Boyd et al., NPB 469 (1996) 419, hep-lat/9602007, Table 5 (REFERENCES.md \u00a73)",
-   "diff_sigma": 7.4145509081814795
+   "diff_sigma": 7.4145509081814795,
+   "prespecified": true
   },
   {
    "check": "SU(2) thermalisation: hot vs cold start, beta=2.25, 8^4",
@@ -148,7 +165,8 @@
    "reference": "equal",
    "criterion": "|diff| < 3 sigma",
    "passed": true,
-   "source": "internal consistency"
+   "source": "internal consistency",
+   "prespecified": true
   },
   {
    "check": "SU(3) thermalisation: hot vs cold start, beta=5.7, 8^4",
@@ -156,7 +174,8 @@
    "reference": "equal",
    "criterion": "|diff| < 3 sigma",
    "passed": true,
-   "source": "internal consistency"
+   "source": "internal consistency",
+   "prespecified": true
   },
   {
    "check": "SU(2) deconfinement Nt=4: Polyakov-susceptibility peak (largest Ns=16)",
@@ -164,7 +183,8 @@
    "reference": "beta_c(Ns->inf) = 2.29895 \u00b1 0.0001",
    "criterion": "largest-Ns peak within \u00b10.03 (coarse beta grid, finite-size shift, no reweighting)",
    "passed": true,
-   "source": "Engels, Mashkevich, Scheideler & Zinovjev, PLB 365 (1996) 219, hep-lat/9509091, Eq.(26) (REFERENCES.md \u00a72)"
+   "source": "Engels, Mashkevich, Scheideler & Zinovjev, PLB 365 (1996) 219, hep-lat/9509091, Eq.(26) (REFERENCES.md \u00a72)",
+   "prespecified": true
   },
   {
    "check": "SU(3) deconfinement Nt=4: Polyakov-susceptibility peak (largest Ns=10)",
@@ -172,7 +192,8 @@
    "reference": "beta_c(Ns->inf) = 5.6925 \u00b1 0.0002",
    "criterion": "largest-Ns peak within \u00b10.04 (coarse beta grid, finite-size shift, no reweighting)",
    "passed": true,
-   "source": "Boyd et al., NPB 469 (1996) 419, hep-lat/9602007, Table 1 (REFERENCES.md \u00a74); 5.6908(2) on 16^3x4"
+   "source": "Boyd et al., NPB 469 (1996) 419, hep-lat/9602007, Table 1 (REFERENCES.md \u00a74); 5.6908(2) on 16^3x4",
+   "prespecified": true
   },
   {
    "check": "SU(2) string tension beta=2.3, 8^4: largest well-measured Creutz ratio chi(4,4)",
@@ -180,7 +201,8 @@
    "reference": "sigma a^2 = 0.1362 (a sqrt(sigma) = 0.369(0.003), 10^4)",
    "criterion": "within \u00b130% (qualitative: small-R Creutz ratios keep Coulomb/excited-state terms; 8^4 is small)",
    "passed": true,
-   "source": "Fingberg, Heller & Karsch, NPB 392 (1993) 493, hep-lat/9208012, Table 3 (REFERENCES.md \u00a75)"
+   "source": "Fingberg, Heller & Karsch, NPB 392 (1993) 493, hep-lat/9208012, Table 3 (REFERENCES.md \u00a75)",
+   "prespecified": true
   },
   {
    "check": "SU(2) string tension beta=2.5, 8^4: largest well-measured Creutz ratio chi(4,4)",
@@ -188,7 +210,8 @@
    "reference": "sigma a^2 = 0.0363 (a sqrt(sigma) = 0.1905(0.0008), 32^4)",
    "criterion": "within \u00b130% (qualitative: small-R Creutz ratios keep Coulomb/excited-state terms; 8^4 is small)",
    "passed": false,
-   "source": "FHK93 Table 3 (UKQCD); BSS95 gives 0.1870(10) (REFERENCES.md \u00a75)"
+   "source": "FHK93 Table 3 (UKQCD); BSS95 gives 0.1870(10) (REFERENCES.md \u00a75)",
+   "prespecified": true
   },
   {
    "check": "SU(3) string tension beta=5.6, 8^4: largest well-measured Creutz ratio chi(3,3)",
@@ -196,7 +219,8 @@
    "reference": "sigma a^2 = 0.2504 (a sqrt(sigma) = 0.5004(0.0023), 8^4)",
    "criterion": "within \u00b130% (qualitative: small-R Creutz ratios keep Coulomb/excited-state terms; 8^4 is small)",
    "passed": false,
-   "source": "Edwards, Heller & Klassen, NPB 517 (1998) 377, hep-lat/9711003, finite-volume table (8^4 at beta=5.6) [executor-read]"
+   "source": "Edwards, Heller & Klassen, NPB 517 (1998) 377, hep-lat/9711003, finite-volume table (8^4 at beta=5.6) [executor-read]",
+   "prespecified": true
   },
   {
    "check": "SU(3) string tension beta=5.7, 8^4: largest well-measured Creutz ratio chi(4,4)",
@@ -204,7 +228,8 @@
    "reference": "sigma a^2 = 0.1505 (a sqrt(sigma) = 0.3879(0.0039), 16^3x32)",
    "criterion": "within \u00b130% (qualitative: small-R Creutz ratios keep Coulomb/excited-state terms; 8^4 is small)",
    "passed": true,
-   "source": "Edwards, Heller & Klassen, NPB 517 (1998) 377, hep-lat/9711003, Table 2 (REFERENCES.md \u00a75)"
+   "source": "Edwards, Heller & Klassen, NPB 517 (1998) 377, hep-lat/9711003, Table 2 (REFERENCES.md \u00a75)",
+   "prespecified": true
   },
   {
    "check": "SU(2) area law at beta=2.3, 8^4: chi(2,2), chi(3,3) > 0",
@@ -212,7 +237,8 @@
    "reference": "area law => chi(R,R) -> sigma a^2 > 0; perimeter law => chi -> 0",
    "criterion": "chi(2,2), chi(3,3) more than 2 sigma above 0",
    "passed": true,
-   "source": "Creutz, PRD 21 (1980) 2308"
+   "source": "Creutz, PRD 21 (1980) 2308",
+   "prespecified": true
   },
   {
    "check": "SU(3) area law at beta=5.7, 8^4: chi(2,2), chi(3,3) > 0",
@@ -220,7 +246,8 @@
    "reference": "area law => chi(R,R) -> sigma a^2 > 0; perimeter law => chi -> 0",
    "criterion": "chi(2,2), chi(3,3) more than 2 sigma above 0",
    "passed": true,
-   "source": "Creutz, PRD 21 (1980) 2308"
+   "source": "Creutz, PRD 21 (1980) 2308",
+   "prespecified": true
   }
  ]
 }
