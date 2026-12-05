@@ -207,6 +207,14 @@ class Lattice:
         W = Lmu @ shift(Lnu, mu, R) @ dag(shift(Lmu, nu, T)) @ dag(Lnu)
         return np.trace(W, axis1=-2, axis2=-1).real / self.N
 
+    def polyakov_field_dir(self, mu):
+        """(1/N) Tr of the product of links along direction mu (closing around the lattice),
+        as a field over the 3 transverse directions.  mu = 0 equals polyakov_field()."""
+        L = np.take(self.U[mu], 0, axis=mu).copy()
+        for t in range(1, self.dims[mu]):
+            L = L @ np.take(self.U[mu], t, axis=mu)
+        return np.trace(L, axis1=-2, axis2=-1) / self.N
+
     def polyakov_field(self):
         """(1/N) Tr of the product of time links, field over spatial sites."""
         L = self.U[0][0].copy()
