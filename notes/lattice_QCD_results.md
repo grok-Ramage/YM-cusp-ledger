@@ -37,7 +37,7 @@ Lattice determinations of the dimension-four gluon condensate \(\langle\frac{\al
 | Lightest glueball mass | positive, discrete | ~~gapped branch occupied~~ **interpretive, UNVERIFIED** |
 | String tension / area law | positive \(\sigma\) | ~~\(a_L<0\) for large loops~~ **CONTRADICTED (R ≤ 4, β ≤ 6, L ≤ 12): fixed-origin a·σ² = 0.406±0.005 at SU(3) β=6.0, 12⁴, R=4, near the Haar value 0.38–0.40** |
 | Gluon condensate | non-zero | ~~non-trivial minimum of \(V_{\rm eff}\)~~ **interpretive, UNVERIFIED (identification with V_eff of x not derived)** |
-| Landau-gauge \(D(0)\) | finite, non-zero | decoupling, ~~consistent with \(a<0\)~~ **UNSOURCED (no curvature measured)** |
+| Landau-gauge \(D(0)\) | finite, non-zero | decoupling, ~~consistent with \(a<0\)~~ **UNSOURCED (no curvature measured)**; finite D(0) on the largest lattices VERIFIED, infinite-volume D(0) ≠ 0 PARTLY (open); see `lattice_gauge_theory.md` §2 correction |
 
 ~~All pure-gauge lattice results examined are consistent with local structural instability of the symmetric point and with a positive mass gap.~~ They remain subject to continuum and infinite-volume extrapolation; they do not by themselves constitute a truncation-free continuum proof.
 

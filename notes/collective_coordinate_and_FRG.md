@@ -82,3 +82,5 @@ Under the coordinate convention \(x\propto\sqrt{F^2}-\langle\sqrt{F^2}\rangle\),
 ## References
 - Horak et al., SciPost Phys. 13, 042 (2022), arXiv:2201.09747.
 - Earlier background-field FRG studies of the condensate: Reuter & Wetterich, hep-th/9411227, hep-th/9708051; Eichhorn, Gies & Pawlowski, arXiv:1010.2153.
+
+> **Correction (2026-12-05, papers checked):** Eichhorn–Gies–Pawlowski arXiv:1010.2153 was read: minimum ⟨F²⟩ ≈ 0.93 GeV⁴ (eq. 33), self-dual background, independent of the infrared asymptotics of the propagators (see `FRG_curvature_diagnostics.md`). Reuter–Wetterich hep-th/9411227 and hep-th/9708051 were **not** opened: UNVERIFIED. The statement that the Horak gluon-mass scale "is consistent with lattice determinations of the decoupling mass" is **VERIFIED at the paper's own level**: m_gap = 0.312(27) GeV (eq. 75) against the lattice value 0.3536(11) GeV (eq. 76), 1.5σ apart.
