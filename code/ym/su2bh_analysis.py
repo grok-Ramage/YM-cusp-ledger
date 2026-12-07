@@ -191,6 +191,9 @@ def main():
         if pt.Nt == 4:
             o["veff"] = veff_point(pt, symmetrise=(pt.h == 0.0))
             o["therm"] = therm_check(pt, pt.h == 0.0)
+        pt._idx = None   # POST-HOC FIX (2026-12-06): release cached bootstrap indices (~0.5 GB per 4-chain point); the
+                         # first run was killed for lack of memory after 95 points. Indices are generated once per point, in
+                         # the same order, before release, so no estimator or error changes.
         S["points"].append(o)
         print("point", k, "n", pt.n, "tau %.1f" % pt.tau, "neff %.0f" % pt.neff, flush=True)
 
@@ -358,7 +361,10 @@ def main():
     C3 = bool(comp) and np.mean([x["pass_"] for x in comp]) >= 0.9
     C4 = True; c4rows = []
     for Ns in (8, 12, 16, 24):
-        row = sorted([(x["beta"], x["h_bi"]) for x in c2l if x["Ns"] == Ns and x["beta"] > BC and x["h_bi"] is not None and np.isfinite(x["h_bi"])])
+        # POST-HOC FIX (2026-12-06): pre-registration §4 defines h_bi only where the h = 0 barrier is uncensored; the committed
+        # code used censored points here as well (the smoothing fills the empty central bins). D4 already applied the rule.
+        row = sorted([(x["beta"], x["h_bi"]) for x in c2l if x["Ns"] == Ns and x["beta"] > BC and x["h_bi"] is not None
+                      and np.isfinite(x["h_bi"]) and not x["censored"]])
         c4rows.append(dict(Ns=Ns, h_bi=row))
         if len(row) >= 2 and any(row[i + 1][1] < row[i][1] for i in range(len(row) - 1)):
             C4 = False
