@@ -1,0 +1,169 @@
+point (4, 8, 2.2, 0.0) n 40000 tau 3.4 neff 5817
+point (4, 8, 2.2, 0.0025) n 40000 tau 3.4 neff 5881
+point (4, 8, 2.2, 0.005) n 40000 tau 3.6 neff 5526
+point (4, 8, 2.2, 0.01) n 40000 tau 3.3 neff 6019
+point (4, 8, 2.2, 0.02) n 40000 tau 3.4 neff 5812
+point (4, 8, 2.25, 0.0) n 40000 tau 8.8 neff 2275
+point (4, 8, 2.25, 0.0025) n 40000 tau 8.5 neff 2340
+point (4, 8, 2.25, 0.005) n 40000 tau 8.6 neff 2334
+point (4, 8, 2.25, 0.01) n 40000 tau 8.5 neff 2367
+point (4, 8, 2.25, 0.02) n 40000 tau 7.3 neff 2745
+point (4, 8, 2.28, 0.0) n 40000 tau 17.7 neff 1130
+point (4, 8, 2.28, 0.0025) n 40000 tau 18.2 neff 1098
+point (4, 8, 2.28, 0.005) n 40000 tau 20.2 neff 991
+point (4, 8, 2.28, 0.01) n 40000 tau 16.9 neff 1182
+point (4, 8, 2.28, 0.02) n 40000 tau 11.2 neff 1793
+point (4, 8, 2.29895, 0.0) n 160000 tau 32.1 neff 2526
+point (4, 8, 2.29895, 0.0025) n 40000 tau 34.6 neff 577
+point (4, 8, 2.29895, 0.00353553) n 40000 tau 30.0 neff 666
+point (4, 8, 2.29895, 0.005) n 40000 tau 32.4 neff 618
+point (4, 8, 2.29895, 0.00707107) n 40000 tau 36.7 neff 545
+point (4, 8, 2.29895, 0.01) n 40000 tau 28.0 neff 715
+point (4, 8, 2.29895, 0.01414214) n 40000 tau 18.4 neff 1085
+point (4, 8, 2.29895, 0.02) n 40000 tau 14.3 neff 1400
+point (4, 8, 2.29895, 0.02828427) n 40000 tau 6.2 neff 3204
+point (4, 8, 2.29895, 0.04) n 40000 tau 3.2 neff 6303
+point (4, 8, 2.29895, 0.05656854) n 40000 tau 2.1 neff 9361
+point (4, 8, 2.29895, 0.08) n 40000 tau 1.6 neff 12589
+point (4, 8, 2.29895, 0.11313708) n 40000 tau 1.2 neff 16270
+point (4, 8, 2.29895, 0.16) n 40000 tau 1.0 neff 20720
+point (4, 8, 2.32, 0.0) n 40000 tau 57.9 neff 345
+point (4, 8, 2.32, 0.0025) n 40000 tau 58.6 neff 342
+point (4, 8, 2.32, 0.005) n 40000 tau 57.4 neff 348
+point (4, 8, 2.32, 0.01) n 40000 tau 41.2 neff 486
+point (4, 8, 2.32, 0.02) n 40000 tau 13.9 neff 1435
+point (4, 8, 2.35, 0.0) n 40000 tau 181.0 neff 110
+point (4, 8, 2.35, 0.0025) n 40000 tau 188.6 neff 106
+point (4, 8, 2.35, 0.005) n 40000 tau 197.0 neff 102
+point (4, 8, 2.35, 0.01) n 40000 tau 92.4 neff 217
+point (4, 8, 2.35, 0.02) n 40000 tau 22.2 neff 903
+point (4, 8, 2.4, 0.0) n 40000 tau 445.8 neff 45
+point (4, 8, 2.4, 0.0025) n 40000 tau 460.6 neff 43
+point (4, 8, 2.4, 0.005) n 40000 tau 1047.4 neff 19
+point (4, 8, 2.4, 0.01) n 40000 tau 369.3 neff 54
+point (4, 8, 2.4, 0.02) n 40000 tau 1.5 neff 13207
+point (4, 12, 2.2, 0.0) n 40000 tau 3.5 neff 5758
+point (4, 12, 2.2, 0.0025) n 40000 tau 3.4 neff 5842
+point (4, 12, 2.2, 0.005) n 40000 tau 3.5 neff 5786
+point (4, 12, 2.2, 0.01) n 40000 tau 3.4 neff 5885
+point (4, 12, 2.2, 0.02) n 40000 tau 3.2 neff 6162
+point (4, 12, 2.25, 0.0) n 40000 tau 9.7 neff 2058
+point (4, 12, 2.25, 0.0025) n 40000 tau 9.8 neff 2037
+point (4, 12, 2.25, 0.005) n 40000 tau 8.8 neff 2283
+point (4, 12, 2.25, 0.01) n 40000 tau 8.5 neff 2342
+point (4, 12, 2.25, 0.02) n 40000 tau 6.5 neff 3082
+point (4, 12, 2.28, 0.0) n 160000 tau 30.1 neff 2688
+point (4, 12, 2.28, 0.0025) n 40000 tau 27.7 neff 721
+point (4, 12, 2.28, 0.005) n 40000 tau 26.0 neff 768
+point (4, 12, 2.28, 0.01) n 40000 tau 15.7 neff 1272
+point (4, 12, 2.28, 0.02) n 40000 tau 6.9 neff 2902
+point (4, 12, 2.29895, 0.0) n 160000 tau 74.7 neff 1084
+point (4, 12, 2.29895, 0.0025) n 40000 tau 72.4 neff 276
+point (4, 12, 2.29895, 0.00353553) n 40000 tau 56.2 neff 356
+point (4, 12, 2.29895, 0.005) n 40000 tau 58.0 neff 345
+point (4, 12, 2.29895, 0.00707107) n 40000 tau 39.0 neff 513
+point (4, 12, 2.29895, 0.01) n 40000 tau 14.0 neff 1425
+point (4, 12, 2.29895, 0.01414214) n 40000 tau 7.1 neff 2807
+point (4, 12, 2.29895, 0.02) n 40000 tau 4.4 neff 4535
+point (4, 12, 2.29895, 0.02828427) n 40000 tau 3.4 neff 5907
+point (4, 12, 2.29895, 0.04) n 40000 tau 2.5 neff 8019
+point (4, 12, 2.29895, 0.05656854) n 40000 tau 1.9 neff 10355
+point (4, 12, 2.29895, 0.08) n 40000 tau 1.5 neff 13585
+point (4, 12, 2.29895, 0.11313708) n 40000 tau 1.2 neff 16800
+point (4, 12, 2.29895, 0.16) n 40000 tau 1.0 neff 19112
+point (4, 12, 2.32, 0.0) n 160000 tau 475.5 neff 241
+point (4, 12, 2.32, 0.0025) n 40000 tau 275.3 neff 73
+point (4, 12, 2.32, 0.005) n 40000 tau 131.4 neff 152
+point (4, 12, 2.32, 0.01) n 40000 tau 5.8 neff 3472
+point (4, 12, 2.32, 0.02) n 40000 tau 3.2 neff 6331
+point (4, 12, 2.35, 0.0) n 160000 tau 1040.9 neff 7789
+point (4, 12, 2.35, 0.0025) n 40000 tau 795.0 neff 25
+point (4, 12, 2.35, 0.005) n 40000 tau 3.3 neff 6088
+point (4, 12, 2.35, 0.01) n 40000 tau 2.7 neff 7547
+point (4, 12, 2.35, 0.02) n 40000 tau 2.1 neff 9638
+point (4, 12, 2.4, 0.0) n 40000 tau 2.0 neff 9860
+point (4, 12, 2.4, 0.0025) n 40000 tau 1.9 neff 10676
+point (4, 12, 2.4, 0.005) n 40000 tau 1.7 neff 11735
+point (4, 12, 2.4, 0.01) n 40000 tau 1.6 neff 12579
+point (4, 12, 2.4, 0.02) n 40000 tau 1.4 neff 14709
+point (4, 16, 2.2, 0.0) n 40000 tau 3.4 neff 5877
+point (4, 16, 2.2, 0.0025) n 40000 tau 3.5 neff 5729
+point (4, 16, 2.2, 0.005) n 40000 tau 3.4 neff 5844
+point (4, 16, 2.2, 0.01) n 40000 tau 3.5 neff 5684
+point (4, 16, 2.2, 0.02) n 40000 tau 3.5 neff 5684
+point (4, 16, 2.25, 0.0) n 40000 tau 9.5 neff 2107
+point (4, 16, 2.25, 0.0025) n 40000 tau 9.9 neff 2020
+point (4, 16, 2.25, 0.005) n 40000 tau 9.6 neff 2089
+point (4, 16, 2.25, 0.01) n 40000 tau 8.6 neff 2326
+point (4, 16, 2.25, 0.02) n 40000 tau 6.4 neff 3143
+point (4, 16, 2.28, 0.0) n 160000 tau 32.9 neff 2437
+point (4, 16, 2.28, 0.0025) n 40000 tau 33.5 neff 598
+point (4, 16, 2.28, 0.005) n 40000 tau 27.4 neff 731
+point (4, 16, 2.28, 0.01) n 40000 tau 12.7 neff 1578
+point (4, 16, 2.28, 0.02) n 40000 tau 6.2 neff 3227
+point (4, 16, 2.29895, 0.0) n 160000 tau 118.8 neff 684
+point (4, 16, 2.29895, 0.0025) n 40000 tau 61.6 neff 325
+point (4, 16, 2.29895, 0.00353553) n 40000 tau 88.5 neff 226
+point (4, 16, 2.29895, 0.005) n 40000 tau 19.5 neff 1026
+point (4, 16, 2.29895, 0.00707107) n 40000 tau 17.2 neff 1162
+point (4, 16, 2.29895, 0.01) n 40000 tau 7.8 neff 2576
+point (4, 16, 2.29895, 0.01414214) n 40000 tau 5.5 neff 3634
+point (4, 16, 2.29895, 0.02) n 40000 tau 4.3 neff 4616
+point (4, 16, 2.29895, 0.02828427) n 40000 tau 3.4 neff 5854
+point (4, 16, 2.29895, 0.04) n 40000 tau 2.4 neff 8279
+point (4, 16, 2.29895, 0.05656854) n 40000 tau 2.0 neff 10214
+point (4, 16, 2.29895, 0.08) n 40000 tau 1.5 neff 13650
+point (4, 16, 2.29895, 0.11313708) n 40000 tau 1.2 neff 16417
+point (4, 16, 2.29895, 0.16) n 40000 tau 1.0 neff 19271
+point (4, 16, 2.32, 0.0) n 160000 tau 1925.3 neff 55
+point (4, 16, 2.32, 0.0025) n 40000 tau 8.8 neff 2274
+point (4, 16, 2.32, 0.005) n 40000 tau 6.8 neff 2935
+point (4, 16, 2.32, 0.01) n 40000 tau 4.5 neff 4406
+point (4, 16, 2.32, 0.02) n 40000 tau 3.1 neff 6494
+point (4, 16, 2.35, 0.0) n 160000 tau 3.7 neff 21651
+point (4, 16, 2.35, 0.0025) n 40000 tau 3.3 neff 6126
+point (4, 16, 2.35, 0.005) n 40000 tau 3.3 neff 6120
+point (4, 16, 2.35, 0.01) n 40000 tau 2.6 neff 7827
+point (4, 16, 2.35, 0.02) n 40000 tau 2.0 neff 9849
+point (4, 16, 2.4, 0.0) n 40000 tau 2.1 neff 9647
+point (4, 16, 2.4, 0.0025) n 40000 tau 1.8 neff 10975
+point (4, 16, 2.4, 0.005) n 40000 tau 1.8 neff 11334
+point (4, 16, 2.4, 0.01) n 40000 tau 1.7 neff 12045
+point (4, 16, 2.4, 0.02) n 40000 tau 1.4 neff 14318
+point (4, 24, 2.28, 0.0) n 160000 tau 38.0 neff 2139
+point (4, 24, 2.29895, 0.0) n 160000 tau 347.2 neff 265
+point (4, 24, 2.29895, 0.0025) n 40000 tau 37.6 neff 532
+point (4, 24, 2.29895, 0.00353553) n 40000 tau 16.5 neff 1211
+point (4, 24, 2.29895, 0.005) n 40000 tau 18.3 neff 1095
+point (4, 24, 2.29895, 0.00707107) n 40000 tau 9.6 neff 2074
+point (4, 24, 2.29895, 0.01) n 40000 tau 7.6 neff 2647
+point (4, 24, 2.29895, 0.01414214) n 40000 tau 5.7 neff 3500
+point (4, 24, 2.29895, 0.02) n 40000 tau 4.2 neff 4761
+point (4, 24, 2.29895, 0.02828427) n 40000 tau 3.3 neff 5994
+point (4, 24, 2.29895, 0.04) n 40000 tau 2.6 neff 7798
+point (4, 24, 2.29895, 0.05656854) n 40000 tau 2.0 neff 10074
+point (4, 24, 2.29895, 0.08) n 40000 tau 1.5 neff 13541
+point (4, 24, 2.29895, 0.11313708) n 40000 tau 1.2 neff 16642
+point (4, 24, 2.29895, 0.16) n 40000 tau 1.0 neff 19211
+point (4, 24, 2.32, 0.0) n 160000 tau 12.4 neff 6480
+point (8, 8, 2.25, 0.0) n 40000 tau 0.6 neff 31757
+{
+ "D1": "unresolved",
+ "D1'": "ising",
+ "D2": "unresolved",
+ "D2'": "mf",
+ "D3_Ns16": "ising",
+ "D3_Ns24": "ising",
+ "D5": "ising",
+ "D4_b2.28": "undefined (fewer than 3 volumes with an uncensored barrier)",
+ "D4_b2.32": "inconsistent with MF",
+ "C": null,
+ "verdict_votes": null,
+ "verdict": null
+}
+verdict ising ['ising', 'ising', 'ising', 'unresolved', 'ising']
+V3 FAIL 43 comparisons; max |z| = 5.21; frac |z|<2 = 0.91
+V4 PASS Ns=8: z=-1.20; Ns=12: z=0.33; Ns=16: z=-0.27
+V5 PASS 72 compared, 71 with p>0.01 (99%)
+V5a n/a 39 pairs; frac |z|<2 = 0.97; max |z| = 2.37
+V6 PASS 184/184 chains pass
