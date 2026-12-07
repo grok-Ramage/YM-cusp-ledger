@@ -1,5 +1,8 @@
 # Lattice SU(2)/SU(3) Wilson-action Monte Carlo: V_eff(x) curvature test
 
+> **Correction (2026-12-06):** this file is the lattice-mc `RESULTS.md` as inherited at 694db19; it is not maintained on this branch. The corrected version is on branch `lattice-mc`. All its error bars are error bars pending recheck (unfreeze gate). The two-knob results are in `results/SU2_TWO_KNOB.md` and use their own new error bars.
+
+
 **Status (2026-12-04, 22:15 EST): complete. All 56 SU(2) jobs and all 46 SU(3) jobs were analysed. Update 2026-12-05 (about 10:30 EST): two post-hoc SU(3) 12^4 jobs were added, 104 raw files in total (§7e).** Validation: SU(2) 12 of 14 PASS (11 of 13 counting only pre-specified checks); SU(3) 11 of 13 PASS, all pre-specified. Reclassification (stated explicitly): the SU(2) total was reported as 12/14 and is 11/13 counting only pre-specified checks. The one check marked `prespecified = false` is the **SU(2) β = 2.5 plaquette on 10^4 vs 16^4/32^4 (a PASS)**. It was written into `validation()` at about 20:38 EST, after the pre-specified 8^4 β = 2.5 check had failed, and first committed in **7c8b378** (20:40 EST). The 10^4 job itself was pre-planned as a volume-scan run. Recomputed from `results/validation.json`:
 - SU(2): 13 pre-specified checks, 11 PASS. The FAILs are the β = 2.5 plaquette on 8^4 and the β = 2.5 Creutz ratio; plus 1 post-hoc PASS.
 - SU(3): 13 pre-specified checks, 11 PASS. The FAILs are the β = 6.0 plaquette on 8^4 and the β = 5.6 Creutz ratio. Two post-hoc PASSes were added on 2026-12-05: the 12^4 plaquettes at β = 5.7 and 6.0 (§7e). They show that the 8^4 β = 6.0 FAIL is a finite-volume effect.

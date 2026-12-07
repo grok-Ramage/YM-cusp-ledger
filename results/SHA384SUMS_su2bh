@@ -28,3 +28,5 @@ a7f5a90dfb2f42553e288777557d1bddf4f3d31cbaec55475fc6af90fad9c331f41d63a51738e275
 88676f7751f30038a6a71976cc045ba162b206720b1fbcbfb4822694155c7d89ce09dc9979b11e3664aaca67e4f534ae  code/ym/su2bh_run.py
 1f84aebeec341b1d89d42fa081c6b3b62506769b680580807dabf5e413ef239b21ba78c43eed94c7f291a85a27f5f892  code/ym/su2bh_validate.py
 353d83b9f319e891821087839a2e57d377799a09ff9e15484c4285c5389cee6ccb592b079ac0da7cafb1b9425d2df5d5  code/ym/su2bh_validate_posthoc.py
+# corrected 2026-12-06 (Gate 2), supersedes the SU2_TWO_KNOB.md line above (line 21, da3c3060…); original retained. Line added at the freeze, 2026-12-06 23:21 EST.
+98971b610bcaa27d4a8bafc1049058365ee08f878b927e2585a10d4836359bf645af67204c4e731e9a1c97ac3641cc7f  results/SU2_TWO_KNOB.md
