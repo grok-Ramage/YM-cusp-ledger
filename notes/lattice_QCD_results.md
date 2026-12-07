@@ -1,5 +1,8 @@
 # Lattice QCD results for the cusp ledger
 
+> **Correction (2026-12-06):** every number or significance statement in this note that comes from our `lattice-mc` runs has error bars pending recheck (unfreeze gate); see `EVIDENCE_REGISTER.md`.
+
+
 Pure SU(3) Yang–Mills lattice calculations provide the gauge-invariant, non-perturbative reference for the mass gap and for the curvature of Wilson-loop effective potentials. Full QCD (with dynamical quarks) is mentioned only where it affects the pure-gauge quantities of interest.
 
 ## 1. Glueball spectrum and mass gap

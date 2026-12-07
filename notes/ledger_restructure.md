@@ -1,5 +1,8 @@
 # Ledger restructure: observable / object / status
 
+> **Correction (2026-12-06):** every number or significance statement in this note that comes from our `lattice-mc` runs has error bars pending recheck (unfreeze gate); see `EVIDENCE_REGISTER.md`.
+
+
 ## Convexity scope
 
 The full 1PI effective action is a Legendre transform and is therefore convex in the infinite-volume limit. At finite volume, or in the presence of a background field, the statement requires care. In a gauge theory the effective action is gauge-fixed; convexity is a property of \(\Gamma[\bar A]\) at fixed gauge, not of a gauge-invariant potential. All FRG curvature statements below are understood to be at fixed gauge and inside a truncation.
@@ -30,7 +33,7 @@ State the observable, the precise object (functional, scale, gauge, truncation),
 
 ## Correction (2026-12-05)
 - Row "Running curvature a(k)": the phrase "Best read as a Savvidy-type instability of the perturbative vacuum" is an interpretation. Horak et al. (arXiv:2201.09747) do not use it (no mention of Savvidy or instability in the text). Label: UNVERIFIED interpretation. **Updated (2026-12-05, papers checked): see the next paragraph.**
-- "lattice: ... with no x or a" (above) agrees with our measurements: no scaling-region curvature a exists to report, and our own fixed-origin and sample-centred loop curvatures are positive for R ≤ 4, β ≤ 6, L ≤ 12 ([RESULTS.md](https://github.com/grok-Ramage/YM-cusp-ledger/blob/694db19abe4c5c81d9b83fbe93db810d1ea74379/RESULTS.md)). The notes lattice_gauge_theory.md, lattice_QCD_results.md and topological_charge_quark_mass.md contradicted this line; they now carry dated corrections.
+- "lattice: ... with no x or a" (above) ~~agrees with our measurements:~~ is not contradicted by our measurements (no test applied; error bars pending recheck (unfreeze gate)): *(Correction 2026-12-06)* no scaling-region curvature a exists to report, and our own fixed-origin and sample-centred loop curvatures are positive for R ≤ 4, β ≤ 6, L ≤ 12 ([RESULTS.md](https://github.com/grok-Ramage/YM-cusp-ledger/blob/694db19abe4c5c81d9b83fbe93db810d1ea74379/RESULTS.md)). The notes lattice_gauge_theory.md, lattice_QCD_results.md and topological_charge_quark_mass.md contradicted this line; they now carry dated corrections.
 
 **Correction (2026-12-05, papers checked): "Savvidy-type instability", PARTLY.**
 - *What is documented.* G. K. Savvidy, Phys. Lett. B 71, 133 (1977), DOI 10.1016/0370-2693(77)90759-6 (abstract read via INSPIRE; full text not read): radiative corrections to massless Yang–Mills theory lead to an instability of the vacuum state, due to infrared singularities. Eichhorn–Gies–Pawlowski (arXiv:1010.2153, Sect. IV and Sect. II, refs. [47, 60]) state that the one-loop effective action for a **colour-magnetic** background has a non-trivial minimum (the "Savvidy vacuum"), but that the configuration is unstable because of the tachyonic Nielsen–Olesen mode, which is why they use instead "the only known stable constant background field, a covariantly-constant selfdual background".

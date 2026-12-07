@@ -1,5 +1,8 @@
 # Lattice gauge theory and the cusp ledger
 
+> **Correction (2026-12-06):** every number or significance statement in this note that comes from our `lattice-mc` runs has error bars pending recheck (unfreeze gate); see `EVIDENCE_REGISTER.md`.
+
+
 Lattice gauge theory supplies the non-perturbative, gauge-invariant reference against which continuum functional methods (FRG, DSE) are calibrated. For the consistency ledger the relevant observables are the distribution of Wilson-loop moments and the infrared behaviour of the Landau-gauge gluon propagator.
 
 ## 1. Wilson loops as the preferred collective coordinate

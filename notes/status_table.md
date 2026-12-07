@@ -1,5 +1,8 @@
 # Frozen status table
 
+> **Correction (2026-12-06):** every number or significance statement in this note that comes from our `lattice-mc` runs has error bars pending recheck (unfreeze gate); see `EVIDENCE_REGISTER.md`.
+
+
 The entries below are compatible with, and not derived from, a single picture of the infrared. No common curvature sign or common normal form is claimed.
 
 | Entry | Observable / object | Status |
@@ -27,7 +30,7 @@ The ledger records probes that are compatible with, and not derived from, a sing
 The frozen table above is left unchanged. Evidence status of its rows, from our measurements and checks (details in `EVIDENCE_REGISTER.md`):
 - Z_N breaking row: the Polyakov-loop curvature changes sign at deconfinement in our data (SU(2) between β = 2.25 and 2.30; SU(3) between 5.68 and 5.72, with a non-ergodicity caveat). That "only" this sign change is controlled cannot be tested by us.
 - Order of the transition: second order for SU(2) and first order for SU(3) are literature statements. Our Nt = 4, Ns ≤ 10 SU(3) runs can neither confirm nor refute first order (expected dip 0.13/0.24/0.37 at Ns = 6/8/10 is below the pipeline's detection power; [RESULTS.md](https://github.com/grok-Ramage/YM-cusp-ledger/blob/694db19abe4c5c81d9b83fbe93db810d1ea74379/RESULTS.md) §7d).
-- FRG row: "Savvidy-type instability" is an interpretation not made by Horak et al.; UNVERIFIED. The row "no collective coordinate x or curvature a" for lattice spectra agrees with our data.
+- FRG row: "Savvidy-type instability" is an interpretation not made by Horak et al.; UNVERIFIED. ~~The row "no collective coordinate x or curvature a" for lattice spectra agrees with our data.~~ Nothing in our data contradicts the row "no collective coordinate x or curvature a" for lattice spectra (no test applied). *(Correction 2026-12-06)*
 - Normal-form remark and rate-function remark: standard statements, not tested by us (we have one control parameter, β).
 
 **Correction (2026-12-05, papers checked) (Savvidy, EGP, D(0), DSE).** "Savvidy-type instability of the perturbative vacuum" in the FRG row: Savvidy 1977 (Phys. Lett. B 71, 133) is a one-loop colour-magnetic-background result that is unstable via the Nielsen–Olesen tachyonic mode; the FRG potentials (Eichhorn–Gies–Pawlowski arXiv:1010.2153; Horak et al. arXiv:2201.09747) use a stable self-dual background. The identification is UNSOURCED (details in `ledger_restructure.md`). Landau-gauge D(0) and DSE decoupling statements: see the dated notes in `lattice_gauge_theory.md` and `FRG_curvature_diagnostics.md`.
