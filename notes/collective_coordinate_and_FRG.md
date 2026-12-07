@@ -78,6 +78,9 @@ Under the coordinate convention \(x\propto\sqrt{F^2}-\langle\sqrt{F^2}\rangle\),
 
 > **Correction (2026-12-05):** **CONTRADICTED/UNSOURCED.** No lattice measurement of a Wilson-loop-distribution curvature in the scaling region exists in the literature we found, and our own measurements give a>0 for R ≤ 4, β ≤ 6, L ≤ 12 (see lattice_gauge_theory.md correction, [RESULTS.md](https://github.com/grok-Ramage/YM-cusp-ledger/blob/694db19abe4c5c81d9b83fbe93db810d1ea74379/RESULTS.md)). The FRG and lattice entries are not measurements of one quantity.
 
+> **Correction (2026-12-06):** The lattice Wilson-loop curvature claim itself is **ILL-POSED AS STATED** (the sign of \(a\) at \(x=0\) is not intrinsic). See `wilson_curvature_open.md` and `EVIDENCE_REGISTER.md` rows 2, 4, 5, 25, 26. Haar and heat-kernel limits are **KNOWN** (\(a>0\)); the remaining **OPEN** gap is continuum flowed SU(3) \(p(x)\) at about 0.3–0.8 fm.
+
+
 
 ## References
 - Horak et al., SciPost Phys. 13, 042 (2022), arXiv:2201.09747.
