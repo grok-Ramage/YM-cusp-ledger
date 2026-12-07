@@ -83,7 +83,9 @@ sits on the edge of the support and gave a meaningless a·σ² ≈ 14. We added 
 
 ## 2. Wilson loops (local), fixed origin: SU(2), 8^4, cold start
 **The sample-centred Wilson-loop a > 0 reported earlier is near-automatic and does not refute the claim a_L < 0 for large loops. That claim is ill-posed without an independently fixed origin.**
-The fixed-origin numbers below are the fair version. Full table (all β, R, volumes): `results/curvature_local_fixed_origin.csv`; subset in `results/fixed_origin_table.md`.
+The fixed-origin numbers below are the fair version.
+
+> **Correction (2026-12-06):** Even with an independently fixed origin, the sign of a at x = 0 is not intrinsic, so the claim remains **ILL-POSED AS STATED**. Reasons (see `notes/wilson_curvature_open.md` on branch `claims-audit-corrections`): (i) x = 0 is not a stationary point (V′(0) ≠ 0); (ii) the sign of a depends on the measure or variable (SU(2): the angle variable shifts a by exactly +1); (iii) there is no centre symmetry fixing the origin for contractible loops (standard, not re-derived from a source); (iv) bare loops need smearing or flow, so the result is flow-scale dependent. Haar and heat-kernel limits are **KNOWN** (a > 0). The remaining **OPEN** gap, with no published measurement, is continuum flowed or smeared SU(3) p(x) at about 0.3–0.8 fm. Full table (all β, R, volumes): `results/curvature_local_fixed_origin.csv`; subset in `results/fixed_origin_table.md`.
 
 | N | β | R | a·σ² @ x=0 (fixed) | a·σ² @ strong-coupling x0 (fixed) | a·σ² sample-centred (near-automatic) | skewness | (mode−mean)/σ | excess kurtosis | maxima |
 |---|---|---|---|---|---|---|---|---|---|
@@ -162,7 +164,7 @@ These use the same origins and rules as SU(2). For SU(3), x_raw = (1/3) Re Tr W 
 | 3 | 8.0 | 4 | 0.55±0.01 | 0.55±0.01 | 0.46±0.01 | 0.42 | -0.45 | -0.48 | 1 |
 
 - **No informative fixed-origin curvature is negative.** Every one of the 70 SU(3) local histograms has a single maximum.
-  - The Haar distribution of (1/3)ReTr U is itself skewed (skewness +0.71, with the mode 0.73σ below the mean). The fixed-origin a·σ² at strong coupling (≈ 0.38–0.40) is the Haar value for that shape.
+  - The Haar distribution of (1/3)ReTr U is itself skewed (skewness +0.71, with the mode 0.73σ below the mean). ~~The fixed-origin a·σ² at strong coupling (≈ 0.38–0.40) is the Haar value for that shape.~~ **Correction (2026-12-06):** the exact Haar values are: local second derivative a·σ² = 0.378; the pipeline's 0.5σ windowed fit gives 0.3925 (`notes/wilson_curvature_open.md` on branch `claims-audit-corrections`). The earlier range 0.38–0.40 was an estimate of those two numbers.
 - **Support rule:** 0 of 280 SU(3) fits are clipped, so nothing changes with or without it.
 - **Statistical reach:** 40 of 210 SU(3) fixed-origin fits are uninformative. They are mostly the plaquette at x = 0 for β ≥ 5.5, which sits 2.6–5.4σ below the mean, plus the 2×2–4×4 loops at β ≥ 12–20 (`results/review/local_fit_rule_and_reach.csv`).
 
@@ -464,6 +466,8 @@ The largest single-plane deviation from the six-plane mean is 1.75σ (plane 23 a
 - **Caveat:** the evidence is one 12^4 cold-start run per β, with no hot-start partner and N_eff ≈ 347 at β = 6.0.
 
 **Other 12^4 outputs.** The 12^4 runs also enter the local Wilson-loop CSVs (`results/curvature_local_*.csv`, `wilson_loops.csv`). All 8 new local histograms have a single maximum. All fixed-origin curvatures are positive (a = 0.39–0.72), with no informative a < 0. The SU(3) histogram count in §2d (70) refers to the pre-12^4 set.
+
+> **Correction (2026-12-06):** The SU(3) β = 6.0, 12⁴, R = 4 value a·σ² = 0.406 ± 0.005 is not "right on" Haar. It is about 3% (2.7σ nominal) above the windowed Haar value 0.3925 (pipeline 0.5σ fit). The local second derivative is 0.378. These error bars are subject to the parked error-bar recheck. See `notes/wilson_curvature_open.md` on branch `claims-audit-corrections`.
 
 **Reproducibility note.** `su3_audit.py` draws its bootstrap resamples from one seeded stream in run order. Rerunning it with the 12^4 files present therefore shifts its error digits for existing rows by up to about 10%. Its committed output is kept as the round-1 (t29u) version. The 12^4 numbers are in `su3_L12.md`.
 
