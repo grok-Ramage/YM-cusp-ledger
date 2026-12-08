@@ -1,0 +1,19 @@
+# SHA-384 manifest, freeze ADDENDUM 2026-12-08 (absolute-zero protocol), written 2026-12-08 18:39:00 EST = 2026-12-08T23:39:00Z.
+# Parent: FREEZE_MANIFEST_2026-12-06.sha384  SHA-384 761ec6e7c2e7498baefb5f1a6fc3445ce806c5e1ae924fb54bfc4ac01b150ca290bc680f4ce16c083d2351708cecea46 (unchanged).
+# Branch head sealed: YM-cusp-ledger@su2-two-knob c2a3e93961664155621e9b96e5c481f8823aa96d (fast-forward of frozen head 9368b9b6595ac08a42547ec3dc54669e9279709b).
+# Format: <sha384 of file content>  <repo>@<branch>:<path>  |  box:<absolute path> for items that exist only on the box. Lines marked [already-committed] are box working copies byte-identical to the named commit's blob (not new commits).
+f33a4166e14e596543bb51511340ddb93ce4e1ffc346adff4331421ae639674c57ed06c93605800336aad97770ffa8d4  YM-cusp-ledger@su2-two-knob:results/su2bh/analysis_before_C4fix.json
+c6742556f4aa3763aea16f90796aff262be872aa499447604806cb4d9fb297f1908cc472f24e015af57618350eaa9130  YM-cusp-ledger@su2-two-knob:FREEZE_2026-12-08_ADDENDUM.md
+b3f975c86618fcab475a54f0f6f89497428fc97cb7a7f3de392dccd0ca56ea59210e613737273a2990a2a348b6b72c1f  box:/workspace/ym-lattice/su2bh-wt/results/su2bh/plots/B4_vs_beta.png [box commit 029a53e, local branch su2-two-knob]
+377fc9a589320660d029e1c8a1788ed64971844105ce3ee5cb5edb0aaaf6527ac9b15a5110fa6ab062897bab2da41577  box:/workspace/ym-lattice/su2bh-wt/results/su2bh/plots/P2_vs_Ns.png [box commit 029a53e, local branch su2-two-knob]
+9551df07574815943a6e05bb7b8f1da464509bcde6b5134b6d1ef3100ad7b4dc1f78000ab147d49917070f62cbe04f60  box:/workspace/ym-lattice/su2bh-wt/results/su2bh/plots/coexistence_map.png [box commit 029a53e, local branch su2-two-knob]
+4f9f4d29047b0d6b66cc02266f3a57804e63c96610eb42bc5e5bccf38774cc1ad8417449524e8eef7973493dcc5c36b6  box:/workspace/ym-lattice/su2bh-wt/results/su2bh/plots/isotherm_betac.png [box commit 029a53e, local branch su2-two-knob]
+61a83a3aa50f2eb30fcabe8236a88c7f3fc8e5341f3dca632876ec2993d6d05264c6dbfc038cc6dbab11c8997fd8fbe1  box:/workspace/ym-lattice/su2bh-wt/results/su2bh/plots/veff_grid.png [box commit 029a53e, local branch su2-two-knob]
+c3e99b182285bd55ee82a4721c6581561a2a541fc00934f5bd6d2d5cefe73894b6962ab7a5bb4bdc996701f20859654d  box:/workspace/ym-lattice/wt-lattice/RESULTS.md [already-committed: blob bae4d42 in 52b380b]
+b1f564f902afb742b66b0427b87d7b6524493e1e91ef5c718b08e4d2dbcc3e2326860a6f87c5d54055c114c56bbef36d  box:/workspace/ym-lattice/wt-claims/EVIDENCE_REGISTER.md [already-committed: blob bde3349 in 4b05596]
+b4668cb86a368b368d6e6747f5c7f42b7712c4684fe751cbfcc49f97befd9098d8f4ea8b904c93ac9c9f1b461e4107ab  box:/workspace/ym-lattice/wt-claims/README.md [already-committed: blob 6e9625a in 412ce30]
+78d988e13a56912e7f1e3da249cb2d251de8803af262812a0487c2c583b9cc567a764140db1da9f86857974a751cb230  box:/workspace/ym-lattice/wt-claims/notes/FRG_curvature_diagnostics.md [already-committed: blob f6ccbeb in 412ce30]
+a2bdf417afe908eae696c1faa4059f326d90585ac98a021176d9e3cf0ab8f4da0c61f61381b4e791230e2c3dec868ae9  box:/workspace/ym-lattice/wt-claims/notes/collective_coordinate_and_FRG.md [already-committed: blob e044dfb in 412ce30]
+7266fe2a6c6ba001668f96635f22001cbfeaa08b2581cb89c2345e18cbc86d7cc3f7fa3538da3f63c2c8b784e33549ff  box:/workspace/ym-lattice/wt-claims/notes/lattice_QCD_results.md [already-committed: blob 851ab40 in 4b05596]
+3b736638132020d76d27db288732b685b91859483514654fe9c155556219e2dda9f61dc329375e01f1ad6f2e382cf081  box:/workspace/ym-lattice/wt-claims/notes/lattice_gauge_theory.md [already-committed: blob 50db9cf in 4b05596]
+7a7e0f35ca1919cf439ce6b79ff5dbdcef126f261097e7b0b959d8e2e7b3e3a09a7e4ee46e2fb8f6806e2d85eb460dd2  box:/workspace/ym-lattice/wt-claims/notes/wilson_curvature_open.md [already-committed: blob c05961a in 4b05596]
